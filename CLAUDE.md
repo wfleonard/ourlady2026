@@ -107,6 +107,10 @@ included.*
   and handling time from `site.ts`, canvases from the DB, articles from
   `lib/blog.ts`. Only its `PAGES` list is hand-kept — add a new page there
   and in `sitemap.ts` together.
+- After a deploy, `node scripts/indexnow.mjs /path ...` (or `--all` for the
+  whole sitemap, `--dry-run` to check) tells Bing and other IndexNow engines
+  what changed. It checks every URL returns 200 first. Google needs Search
+  Console instead.
 - `JsonLd.tsx` renders structured data as inline `<script type="application/ld+json">`.
 - Layout carries Organization + WebSite schema.
 - Every page has an `alternates: { canonical }` in metadata.
