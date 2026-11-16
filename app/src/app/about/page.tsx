@@ -80,8 +80,8 @@ export default function AboutPage() {
           <h1 className="mt-3 text-4xl md:text-5xl font-bold leading-tight">About Primos Maternos</h1>
           <p className="mt-5 text-lg text-stone-700 leading-relaxed max-w-2xl mx-auto">
             Primos Maternos is a small business, {ORG.legalName}, in {ORG.city}, New Jersey. We
-            sell one image, Our Lady of Guadalupe, as a canvas print in three sizes, printed in the
-            USA, and we answer every order, question and return ourselves.
+            sell one image, Our Lady of Guadalupe, as a canvas print in three sizes, usually printed
+            in the USA, and we answer every order, question and return ourselves.
           </p>
         </div>
       </section>

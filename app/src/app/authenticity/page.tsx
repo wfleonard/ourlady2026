@@ -502,8 +502,8 @@ export default function AuthenticityPage() {
 
         <section className="border-t border-stone-200 pt-10 text-center">
           <p className="text-lg">
-            Every canvas ships with both certifications, and the image is printed in the United
-            States.
+            Every canvas ships with both certifications, and the canvas is usually printed in the
+            United States.
           </p>
           <p className="mt-3 text-stone-600">
             Who we are, and who prints and ships your canvas:{" "}
