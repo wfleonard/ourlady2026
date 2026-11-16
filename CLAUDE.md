@@ -84,14 +84,19 @@ The site never claims:
 - That every canvas is individually certified by the archdiocese today
   (only the 1998 print run was documented)
 - That the canvas is manufactured in Mexico (the physical print happens
-  in the USA)
+  in the USA, or occasionally India; see below)
+- That *every* canvas is printed in the USA. When the US print partner
+  can't meet the handling window, a partner in India prints and ships
+  the order direct, without asking the buyer first. So every printing
+  claim says "usually", and the full statement (`PRINT_ORIGIN` in
+  `site.ts`) is on `/shipping-and-returns` and `/about`
 - A blessing by Pope Francis (that was on the earlier site's copy but
   is not documented in the source materials)
 
 The `/authenticity` page states the chain in the language of the
 documents. Any page or email that mentions authenticity uses the same
 three-part sentence: *image created in Mexico from a scan of the
-original tilma · canvas printed in the USA · two Mexican certificates
+original tilma · canvas usually printed in the USA · two Mexican certificates
 included.*
 
 ## SEO / AEO scaffolding

@@ -19,7 +19,7 @@ export const dynamic = "force-dynamic";
 export const metadata = {
   title: "Our Lady of Guadalupe Pictures, Prints and Canvases — from $57",
   description:
-    "Our Lady of Guadalupe canvas prints and framed pictures from $57 to $324, framed or unframed, in three sizes. Printed in the USA from a digital archive of the tilma certified in Mexico in 1998. Free shipping to all 50 states and Puerto Rico.",
+    "Our Lady of Guadalupe canvas prints and framed pictures from $57 to $324, framed or unframed, in three sizes. Usually usually printed in the USA from a digital archive of the tilma certified in Mexico in 1998. Free shipping to all 50 states and Puerto Rico.",
   alternates: {
     canonical: "/our-lady-of-guadalupe-prints",
     languages: { en: "/our-lady-of-guadalupe-prints", es: ES_BASE },
@@ -132,7 +132,7 @@ export default async function PrintsPage() {
             We sell one image, Our Lady of Guadalupe, as a canvas print in three sizes: unframed
             from <strong>$114</strong>, framed and ready to hang at <strong>$214</strong>, and a
             small 12&quot; × 18&quot; ready-to-hang canvas at <strong>$57</strong>. Every one is
-            printed in the USA from a digital archive of the tilma certified in Mexico in 1998,
+            usually printed in the USA from a digital archive of the tilma certified in Mexico in 1998,
             ships free to all 50 states and Puerto Rico, and comes with both Mexican
             certifications.
           </p>

@@ -3,7 +3,7 @@
 E-commerce site for Saxon Enterprises, Inc (dba Primos Maternos). Sells
 Our Lady of Guadalupe canvases printed from a digital archive of the
 Sacred Original, certified in Mexico in 1998 as a faithful reproduction.
-Canvases are printed in the United States and ship free to the 50 U.S.
+Canvases are usually printed in the United States and ship free to the 50 U.S.
 states and Puerto Rico.
 
 ## Stack
@@ -109,7 +109,7 @@ the documents. Every other page that mentions authenticity links to it.
 
 Provenance sentence used across the store: *the digital image was
 created in Mexico from a scan of the original tilma at the Basilica in
-Mexico City; the canvas is printed in the USA; two certificates from
+Mexico City; the canvas is usually printed in the USA; two certificates from
 Mexico verifying the image accompany every order.*
 
 ## SEO and AI-answer readiness

@@ -66,7 +66,7 @@ The full gift guide is up:
 
 [**See the gift guide →**](https://primosmaternos.com/gifts?utm_source=gmail&utm_medium=email&utm_campaign=holiday-2026&utm_content=1)
 
-Eight SKUs, from a $57 gallery wrap to a $324 large rolled canvas, with five framed 24"×36" options in the middle at $214. The image comes from a digital archive of the Sacred Original, certified in Mexico in 1998 as a faithful reproduction, and both certifications ship with every order. You don't have to take that on trust: [we publish both certificates in full](https://primosmaternos.com/authenticity), alongside crops of the face, the stars and the weave cut from the actual print file at full size. Canvases are printed in the USA on archival stock. Free U.S. shipping, 30 days to return.
+Eight SKUs, from a $57 gallery wrap to a $324 large rolled canvas, with five framed 24"×36" options in the middle at $214. The image comes from a digital archive of the Sacred Original, certified in Mexico in 1998 as a faithful reproduction, and both certifications ship with every order. You don't have to take that on trust: [we publish both certificates in full](https://primosmaternos.com/authenticity), alongside crops of the face, the stars and the weave cut from the actual print file at full size. Canvases are usually printed in the USA on archival stock. Free U.S. shipping, 30 days to return.
 
 Thanks,
 Peace Bill
@@ -91,7 +91,7 @@ Dear @firstname,
 
 No discount code. No manufactured panic. Just a real deadline: November 20.
 
-Just this: the image comes from a digital archive of the Sacred Original, certified in Mexico in 1998 as a faithful reproduction, and [both certificates are published in full](https://primosmaternos.com/authenticity). The canvas is printed in the USA on archival stock at 287.5 pixels per inch, and it lasts. The 24"×36" framed at $214 is the piece most people give — ready to hang the moment it's unwrapped, five frame styles to match the recipient's home.
+Just this: the image comes from a digital archive of the Sacred Original, certified in Mexico in 1998 as a faithful reproduction, and [both certificates are published in full](https://primosmaternos.com/authenticity). The canvas is usually printed in the USA on archival stock at 287.5 pixels per inch, and it lasts. The 24"×36" framed at $214 is the piece most people give — ready to hang the moment it's unwrapped, five frame styles to match the recipient's home.
 
 Not sure which size? The [size guide](https://primosmaternos.com/canvas-sizes) gives the viewing distance and hanging height for each one, which is usually what settles it.
 

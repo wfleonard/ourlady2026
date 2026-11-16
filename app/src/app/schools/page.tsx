@@ -9,7 +9,7 @@ export const metadata = {
   alternates: { canonical: "/schools" },
   title: "For Your Catholic School — Our Lady of Guadalupe Canvas",
   description:
-    "24\" × 36\" rolled canvas of the tilma, printed from a digital archive of the Sacred Original certified in Mexico in 1998 as a faithful reproduction; the canvas is printed in the USA. Two Mexican certifications included. $114 per canvas, free U.S. shipping — for religious ed classrooms, school chapels, and December 12 celebrations.",
+    "24\" × 36\" rolled canvas of the tilma, printed from a digital archive of the Sacred Original certified in Mexico in 1998 as a faithful reproduction; the canvas is usually printed in the USA. Two Mexican certifications included. $114 per canvas, free U.S. shipping — for religious ed classrooms, school chapels, and December 12 celebrations.",
 };
 
 const PRICE_CENTS = 11400;
@@ -38,7 +38,7 @@ export default function SchoolsPage() {
               reproduction. The image, known as the{" "}
               <strong>Virgen Peregrina</strong>, was blessed by{" "}
               <strong>Pope John Paul II on January 25, 1999</strong>. The
-              canvas is printed in the USA on archival stock. Two Mexican
+              canvas is usually printed in the USA on archival stock. Two Mexican
               certifications are included with every canvas.
             </p>
             <div className="mt-6 flex items-baseline gap-4">

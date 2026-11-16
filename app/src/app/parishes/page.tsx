@@ -9,7 +9,7 @@ export const metadata = {
   alternates: { canonical: "/parishes", languages: { en: "/parishes", es: "/parroquias" } },
   title: "For Your Parish — Our Lady of Guadalupe Canvas",
   description:
-    "24\" × 36\" rolled canvas reproduction of the tilma of Saint Juan Diego, printed from a digital archive of the Sacred Original certified in Mexico in 1998 as a faithful reproduction; the canvas is printed in the USA. Two Mexican certifications included. $114 with free U.S. shipping.",
+    "24\" × 36\" rolled canvas reproduction of the tilma of Saint Juan Diego, printed from a digital archive of the Sacred Original certified in Mexico in 1998 as a faithful reproduction; the canvas is usually printed in the USA. Two Mexican certifications included. $114 with free U.S. shipping.",
 };
 
 const PRICE_CENTS = 11400;
@@ -37,7 +37,7 @@ export default function ParishesPage() {
               Juan Diego, printed from a digital archive of the Sacred
               Original created in Mexico and certified in 1998 by the
               Archbishop Primate of Mexico as a faithful reproduction. The
-              canvas is printed in the USA. Two Mexican certifications are
+              canvas is usually printed in the USA. Two Mexican certifications are
               included with every canvas.
             </p>
             <div className="mt-6 flex items-baseline gap-4">

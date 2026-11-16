@@ -161,7 +161,7 @@ export default async function ProductoPage({
               La imagen, conocida como la Virgen Peregrina, fue bendecida por el
               papa Juan Pablo II el 25 de enero de 1999
             </li>
-            <li>Impreso sobre lienzo de archivo en EE. UU.</li>
+            <li>Impreso sobre lienzo de archivo, normalmente en EE. UU.</li>
             <li>Cada cuadro incluye dos certificaciones mexicanas</li>
             <li>Envío gratis a los 50 estados de EE. UU. y Puerto Rico</li>
           </ul>

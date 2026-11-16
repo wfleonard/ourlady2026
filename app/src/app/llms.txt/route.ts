@@ -1,6 +1,6 @@
 import { listProducts } from "@/lib/db";
 import { posts } from "@/lib/blog";
-import { HANDLING_DAYS, ORG, RETURN_POLICY, SITE_URL } from "@/lib/site";
+import { HANDLING_DAYS, ORG, PRINT_ORIGIN, RETURN_POLICY, SITE_URL } from "@/lib/site";
 import { ES_BASE } from "@/lib/catalogEs";
 
 /**
@@ -15,7 +15,7 @@ export const dynamic = "force-dynamic";
 const PAGES: { path: string; title: string; summary: string }[] = [
   { path: "/our-lady-of-guadalupe-prints", title: "Pictures, prints and canvases", summary: "Every option and price side by side, framed vs unframed, and why the unframed print costs less." },
   { path: ES_BASE, title: "Cuadro de la Virgen de Guadalupe", summary: `The catalog in Spanish: every option and price, framed vs unframed, gift dates, and a Spanish page for each canvas at ${ES_BASE}/{sku}.` },
-  { path: "/about", title: "About", summary: "Saxon Enterprises, Inc. of Tinton Falls, NJ: one image, printed in the USA; who prints and ships each order; what to look for in a religious art seller." },
+  { path: "/about", title: "About", summary: "Saxon Enterprises, Inc. of Tinton Falls, NJ: one image, usually printed in the USA; who prints and ships each order; what to look for in a religious art seller." },
   { path: "/authenticity", title: "Authenticity", summary: "Why Guadalupe prints differ, the size of the original tilma, hand painted vs printed, print resolution, and the two Mexican certifications behind this image." },
   { path: "/canvas-sizes", title: "Canvas sizes", summary: "12x18 gallery wrap, 24x36 framed or rolled, 36x54 rolled: resolution, viewing distance, and hanging height for each." },
   { path: "/canvas-and-frame-guide", title: "Canvas and frame guide", summary: "Rolled vs gallery wrap vs framed vs poster with prices, the five frames compared, and how to frame, hang, clean and protect the canvas from sagging and fading." },
@@ -58,11 +58,12 @@ export async function GET() {
 
 > ${ORG.description}
 
-${ORG.name} is the store name of ${ORG.legalName}, based in ${ORG.city}, ${ORG.state}. It sells canvas reproductions of the image of Our Lady of Guadalupe: image created in Mexico from a scan of the original tilma · canvas printed in the USA · two Mexican certificates included.
+${ORG.name} is the store name of ${ORG.legalName}, based in ${ORG.city}, ${ORG.state}. It sells canvas reproductions of the image of Our Lady of Guadalupe: image created in Mexico from a scan of the original tilma · canvas usually printed in the USA · two Mexican certificates included.
 
 - A December 12, 1998 certification signed by Cardinal Norberto Rivera Carrera, Archbishop Primate of Mexico, calls a print a "faithful reproduction of the digital archive of the Sacred Original." The digital capture and reproduction were done by DIGITAL COLOR S.A. DE C.V.
 - The image (Virgen Peregrina) was blessed by Pope John Paul II on January 25, 1999.
 - Shipping is free to all 50 US states and Puerto Rico. Orders leave in ${HANDLING_DAYS.min} to ${HANDLING_DAYS.max} business days. Buyers outside the US can order through the eBay listing linked on each product page.
+- ${PRINT_ORIGIN}
 - Returns are accepted within ${RETURN_POLICY.merchantReturnDays} days of delivery for a full refund; the buyer pays return shipping.
 - Contact: ${ORG.email}
 

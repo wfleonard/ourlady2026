@@ -189,7 +189,7 @@ export default function CanvasAndFrameGuidePage() {
             </table>
           </div>
           <p className="mt-4 text-sm text-stone-500">
-            Every format is printed in the USA from the same image, and every canvas ships free with
+            Every format is printed from the same image, usually in the USA, and every canvas ships free with
             both Mexican certifications. For which size fits your wall, see the{" "}
             <Link href="/canvas-sizes" className="text-[var(--accent)] underline">
               size guide

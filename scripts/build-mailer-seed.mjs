@@ -87,6 +87,25 @@ const SEGMENT_MOVES = [
 const TEXT_UPDATES = [
   // shipped-1 first linked FedEx only; now @carrier picks FedEx or USPS.
   ["shipped-1", "b410ebda2958fbad2471e42fd18dbdca"],
+  // "Printed in the USA" became "usually printed in the USA" (Nov 2026): some
+  // orders are printed by a partner in India. See PRINT_ORIGIN in site.ts.
+  ["a-1", "def33472ef6410f775928cdf47f4cb2b"],
+  ["a-2", "de8f8da34c3074d646df83c839c4f220"],
+  ["a-3", "a1bee88a3a01c6f56d796f6e743217fd"],
+  ["a-4", "fb1e9d15b4f5c0893ad8cef84eac7043"],
+  ["a-5", "f0f7374bb868361133a5e8c2d5eba2ec"],
+  ["a-7", "7df978ed59344306fd14cc09b351734e"],
+  ["a-8", "2c1615687d8408cd172c399650c68817"],
+  ["b-1", "60f14857670510da30312217e71ddc03"],
+  ["b-2", "d206be2613242298f017040a8b7e7ca3"],
+  ["b-3", "bbf97fb9b723acc70fd1e31cda927da9"],
+  ["c-1", "9a5a67997fe762c2cff145b0b477c247"],
+  ["c-2", "5170bd42f21cfeb2aa90b4d39f87f986"],
+  ["c-3", "2071272b2c644e8889c1a2e9f699b3bd"],
+  ["d-1", "9bb59a7df95331ea48075a913948f6c9"],
+  ["holiday-1", "c53817ed9a267731042db7e1c16b70ae"],
+  ["holiday-2", "d21f99b2dfaa05c88b22989c98ba3a89"],
+  ["intl-1", "2e1c4778fef2532b837cfbbcc7b4fc75"],
 ];
 
 const sql = [

@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { JsonLd } from "@/components/JsonLd";
-import { ORG, SITE_URL, RETURN_POLICY, ORDER_BY, orderByDate, type OrderByKey } from "@/lib/site";
+import { ORG, PRINT_ORIGIN, SITE_URL, RETURN_POLICY, ORDER_BY, orderByDate, type OrderByKey } from "@/lib/site";
 
 export const metadata = {
   title: "Shipping and Returns — Primos Maternos",
@@ -47,6 +47,10 @@ const faq = [
   {
     q: "Can I cancel or change my order?",
     a: "Within 24 hours of placing it, yes, for a full refund. After that the canvas is usually in production and cannot be pulled back. If the order has not yet shipped it is always worth emailing to ask.",
+  },
+  {
+    q: "Where is my canvas printed?",
+    a: PRINT_ORIGIN,
   },
   {
     q: "Do you ship outside the United States?",
@@ -181,6 +185,7 @@ export default function ShippingAndReturnsPage() {
             stretched, framed or rolled, and the framed pieces sit at the longer end of that
             range. Carrier transit comes on top of it.
           </p>
+          <p className="mt-4">{PRINT_ORIGIN}</p>
           <p className="mt-4">
             Rolled canvases travel in a protective tube. Framed and gallery wrap pieces travel
             boxed and ready to hang. Whatever you order, both Mexican certifications come with

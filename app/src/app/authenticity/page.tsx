@@ -70,7 +70,7 @@ const printFaq = [
   },
   {
     q: "What do the 1998 certified archive and the two Mexican certifications mean, in plain words?",
-    a: "A Mexican firm, Digital Color, S.A. de C.V., captured a digital archive of the Sacred Original, the tilma kept at the Basilica in Mexico City, and made a print from it. The capture date is not recorded, only that the archive existed by December 12, 1998, when Cardinal Norberto Rivera Carrera, Archbishop Primate of Mexico, certified that print as a faithful reproduction of the archive. The second certificate records that the image known as the Virgen Peregrina was blessed by Pope John Paul II on January 25, 1999. In short: image created in Mexico from a scan of the original tilma, canvas printed in the USA, two Mexican certificates included. The certificates describe the image's history, not each canvas printed today.",
+    a: "A Mexican firm, Digital Color, S.A. de C.V., captured a digital archive of the Sacred Original, the tilma kept at the Basilica in Mexico City, and made a print from it. The capture date is not recorded, only that the archive existed by December 12, 1998, when Cardinal Norberto Rivera Carrera, Archbishop Primate of Mexico, certified that print as a faithful reproduction of the archive. The second certificate records that the image known as the Virgen Peregrina was blessed by Pope John Paul II on January 25, 1999. In short: image created in Mexico from a scan of the original tilma, canvas usually printed in the USA, two Mexican certificates included. The certificates describe the image's history, not each canvas printed today.",
   },
 ];
 
@@ -94,7 +94,7 @@ const lineage = [
   ],
   ["Virgen Peregrina blessed", "Pope John Paul II · January 25, 1999"],
   ["Great Jubilee pilgrimage through Mexico", "January 1999 – April 2000"],
-  ["Primos Maternos canvas", "Printed in the United States"],
+  ["Primos Maternos canvas", "Usually printed in the United States"],
 ];
 
 export default function AuthenticityPage() {
@@ -186,7 +186,7 @@ export default function AuthenticityPage() {
             What we can say about ours is documentary, and it is narrower than most shops would
             claim: the December 12, 1998 certification below calls the associated print a
             faithful reproduction — <em>reproducción fiel</em> — of the digital archive of the
-            Sacred Original. Our canvases are printed in the United States from that historical
+            Sacred Original. Our canvases are usually printed in the United States from that historical
             image lineage.
           </p>
           <p className="mt-4">

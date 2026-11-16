@@ -23,7 +23,7 @@ export const metadata = {
 const faq = [
   {
     q: "What is a good Christmas gift for a Mexican Catholic grandmother?",
-    a: `An Our Lady of Guadalupe canvas she can hang the same day: the 24 by 36 inch print in a gold frame, $214, ready to hang, or the 12 by 18 inch canvas at $57 for a smaller wall or a home altar. The image was created in Mexico from a scan of the original tilma, the canvas is printed in the USA, and two Mexican certificates come with it. Shipping is free; order by ${orderByDate("christmas")} for Christmas delivery.`,
+    a: `An Our Lady of Guadalupe canvas she can hang the same day: the 24 by 36 inch print in a gold frame, $214, ready to hang, or the 12 by 18 inch canvas at $57 for a smaller wall or a home altar. The image was created in Mexico from a scan of the original tilma, the canvas is usually printed in the USA, and two Mexican certificates come with it. Shipping is free; order by ${orderByDate("christmas")} for Christmas delivery.`,
   },
   {
     q: "Is there an Our Lady of Guadalupe gift under $60?",
@@ -86,7 +86,7 @@ export default async function GiftsPage() {
             Carrera, Archbishop Primate of Mexico, certified on December
             12, 1998 as a faithful reproduction. The image, known as the
             Virgen Peregrina, was blessed by Pope John Paul II on January
-            25, 1999. The canvas is printed in the USA. Two Mexican
+            25, 1999. The canvas is usually printed in the USA. Two Mexican
             certifications ship with every order. Free shipping to the 50
             U.S. states and Puerto Rico.
           </p>

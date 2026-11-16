@@ -20,15 +20,481 @@ Saxon Enterprises, Inc. — dba Primos Maternos
 wfleonard@primosmaternos.com · 732-673-4260$tpl$, updated_at = NOW()
  WHERE slug = $tpl$shipped-1$tpl$ AND md5(body) = 'b410ebda2958fbad2471e42fd18dbdca';
 
+UPDATE mail_templates SET subject = $tpl$An authentic Our Lady of Guadalupe canvas for @parishname$tpl$, preview = $tpl$24×36 rolled canvas, image from the 1998-certified digital archive of the Sacred Original, usually printed in the USA. Two Mexican certificates. $114 with free shipping.$tpl$,
+  body = $tpl$Dear @firstname,
+
+I'm writing because @parishname in @city, @state is dedicated to Our Lady of Guadalupe, and I wanted you to know about something that may be useful for your parish or ministry.
+
+Primos Maternos offers a 24" × 36" rolled canvas reproduction of the tilma of Saint Juan Diego. The image comes from a digital archive of the Sacred Original, which Cardinal Norberto Rivera Carrera, Archbishop Primate of Mexico, certified on December 12, 1998 as a faithful reproduction. The canvas is usually printed in the USA on archival stock at 287.5 pixels per inch, with nothing enlarged to fill it. Both Mexican certifications come with every order, and both are published in full at [primosmaternos.com/authenticity](https://primosmaternos.com/authenticity) so you can read them before you decide.
+
+**$114 per canvas. Free shipping to the 50 U.S. states and Puerto Rico.**
+
+The timing may also matter to you — Pope Leo XIV has opened a Jubilee Year for Our Lady of Guadalupe, running October 12, 2026 through October 12, 2027, marking 50 years since the tilma was carried into the current New Basilica.
+
+[**Order for @parishname →**](https://primosmaternos.com/parishes?utm_source=gmail&utm_medium=email&utm_campaign=parish-outreach-2026&utm_content=a-1)
+
+Thanks,
+Peace Bill
+
+William F. Leonard
+Saxon Enterprises, Inc. — dba Primos Maternos
+15 Shea Ln, Tinton Falls, NJ 07724
+wfleonard@primosmaternos.com · 732-673-4260$tpl$, updated_at = NOW()
+ WHERE slug = $tpl$a-1$tpl$ AND md5(body) = 'def33472ef6410f775928cdf47f4cb2b';
+
+UPDATE mail_templates SET subject = $tpl$The documents behind the image, and what they do not say$tpl$, preview = $tpl$Cardinal Rivera's 1998 certification and the Virgen Peregrina, both published in full for you to read.$tpl$,
+  body = $tpl$Dear @firstname,
+
+Following up on the canvas I wrote to you about, because the documentation is the part that usually matters to a parish, and it is the part most sellers gesture at without showing.
+
+Two Mexican certifications are preserved with the image.
+
+The first is dated **December 12, 1998** and signed by **Cardinal Norberto Rivera Carrera, Archbishop Primate of Mexico**. It describes the associated print as a *"reproducción fiel del archivo digital del Sagrado Original"* — a **faithful reproduction of the digital archive of the Sacred Original**. The same document identifies **Digital Color, S.A. de C.V.** with the digital capture and reproduction.
+
+The second records that the image known as the **Virgen Peregrina** was **blessed by Pope John Paul II on January 25, 1999**, and traveled throughout Mexico from January 1999 to April 2000 for the Great Jubilee.
+
+Both are published in full, with the Spanish transcribed and translated:
+
+[**Read the certifications →**](https://primosmaternos.com/authenticity?utm_source=gmail&utm_medium=email&utm_campaign=parish-outreach-2026&utm_content=a-2)
+
+The same page says what the documents do *not* establish, which I think matters as much. They do not mean that Cardinal Rivera examined any canvas printed since, that any canvas sold today was individually blessed, or that the Church endorses our business. Primos Maternos came under its current ownership in 2005, years after these events, and we present what survives rather than filling the gaps.
+
+Our canvases are usually printed in the United States and ship rolled, at **$114 with free shipping to the 50 states and Puerto Rico**.
+
+Thanks,
+Peace Bill
+
+William F. Leonard
+Saxon Enterprises, Inc. — dba Primos Maternos
+15 Shea Ln, Tinton Falls, NJ 07724
+wfleonard@primosmaternos.com · 732-673-4260$tpl$, updated_at = NOW()
+ WHERE slug = $tpl$a-2$tpl$ AND md5(body) = 'de8f8da34c3074d646df83c839c4f220';
+
+UPDATE mail_templates SET subject = $tpl$What the Aztecs read in the Guadalupe image$tpl$, preview = $tpl$Every fold, sash, and star was a message. A short read for your Guadalupe ministry or December 12 preparation.$tpl$,
+  body = $tpl$Dear @firstname,
+
+Not a sales email — just an article your Guadalupe ministry may find useful for catechesis, a bulletin insert, or December 12 preparation.
+
+Spanish missionaries preached in Mexico for ten years before the tilma with almost no result. In the ten years after Juan Diego opened his cloak in front of the bishop, roughly nine million Aztecs were baptized. Historians of the image now understand why: to the Aztecs the image was a codex, written in symbols they read at a glance.
+
+The mestiza face anticipating a race that didn't yet exist. Hair parted in the middle with no tie — an Aztec sign for a pregnant virgin. The black sash — the Aztec maternity belt. The four-petaled Nahui Ollin over the womb — the Aztec glyph for the presence of God. The stars on her mantle matching the actual sky over Mexico City on the morning of December 12, 1531.
+
+Full breakdown with sources, in about seven minutes of reading:
+
+[**Read: A Codex in the Image →**](https://primosmaternos.com/blog/codex-symbols?utm_source=gmail&utm_medium=email&utm_campaign=parish-outreach-2026&utm_content=a-3)
+
+For parishes and ministries that would like the image itself, we make a 24" × 36" rolled canvas — usually printed in the USA from the same 1998-certified digital archive of the Sacred Original — available for $114, with free U.S. shipping and both Mexican certifications.
+
+[See the image →](https://primosmaternos.com/parishes?utm_source=gmail&utm_medium=email&utm_campaign=parish-outreach-2026&utm_content=a-3b)
+
+Thanks,
+Peace Bill
+
+William F. Leonard
+Saxon Enterprises, Inc. — dba Primos Maternos
+15 Shea Ln, Tinton Falls, NJ 07724
+wfleonard@primosmaternos.com · 732-673-4260$tpl$, updated_at = NOW()
+ WHERE slug = $tpl$a-3$tpl$ AND md5(body) = 'a1bee88a3a01c6f56d796f6e743217fd';
+
+UPDATE mail_templates SET subject = $tpl$Ideas for the Guadalupe canvas at @parishname$tpl$, preview = $tpl$Shrines, Dec 12 processions, Hispanic ministry, religious education, raffles — six ways parishes have used it.$tpl$,
+  body = $tpl$Dear @firstname,
+
+A last note, then I'll stop.
+
+The 24" × 36" rolled canvas we make has been ordered by parishes for:
+
+- Parish Guadalupe shrines
+- December 12 processions and vigil Masses
+- Hispanic ministry meeting spaces and offices
+- Religious education classrooms
+- Rectory and parish office display
+- Fundraising raffles for the ministry
+
+With the Jubilee Year opening October 12 and the feast day on December 12, this is a natural year to add the image somewhere in the parish that doesn't have it yet, or refresh what does.
+
+For a parish weighing an image for a church, chapel, school or ministry space, the documentation is there to be examined rather than taken on a claim:
+
+- Cardinal Rivera's **December 12, 1998** certification of the associated print as a faithful reproduction of the digital archive of the Sacred Original
+- **Digital Color, S.A. de C.V.** named with the digital capture and reproduction
+- The **January 25, 1999** blessing by Pope John Paul II of the image known as the Virgen Peregrina
+- Its pilgrimage through Mexico for the Great Jubilee, January 1999 to April 2000
+
+[Read the certifications and the English translations →](https://primosmaternos.com/authenticity?utm_source=gmail&utm_medium=email&utm_campaign=parish-outreach-2026&utm_content=a-4b)
+
+**$114 per canvas. Free shipping to the 50 U.S. states and Puerto Rico. Usually printed in the USA. Both Mexican certifications included. Ships rolled, ready for local framing.**
+
+[**Order for @parishname →**](https://primosmaternos.com/parishes?utm_source=gmail&utm_medium=email&utm_campaign=parish-outreach-2026&utm_content=a-4)
+
+Ordering more than one for a diocesan or school initiative? Reply to this email or text me at 732-673-4260 for a bulk quote.
+
+Thanks,
+Peace Bill
+
+William F. Leonard
+Saxon Enterprises, Inc. — dba Primos Maternos
+15 Shea Ln, Tinton Falls, NJ 07724
+wfleonard@primosmaternos.com · 732-673-4260$tpl$, updated_at = NOW()
+ WHERE slug = $tpl$a-4$tpl$ AND md5(body) = 'fb1e9d15b4f5c0893ad8cef84eac7043';
+
+UPDATE mail_templates SET subject = $tpl$Framed, rolled, or small: which canvas fits @parishname$tpl$, preview = $tpl$Four sizes from $57 to $324, framed or rolled for local framing. Free shipping on all of them.$tpl$,
+  body = $tpl$Dear @firstname,
+
+Since I last wrote, a few pastors have asked whether the canvas comes in anything besides the 24" × 36" rolled size. It does, and the right one depends on where it will hang.
+
+[![Our Lady of Guadalupe canvas shown framed on a wall and rolled for shipping](https://primosmaternos.com/email/framed-and-rolled-canvas.jpg)](https://primosmaternos.com/canvas-sizes?utm_source=gmail&utm_medium=email&utm_campaign=parish-outreach-2026&utm_content=a-5-img)
+
+- **12" × 18" gallery wrap, $57.** Ready to hang, no frame needed. For parish offices, classrooms, or a gift for catechists and volunteers.
+- **24" × 36" rolled, $114.** The one I wrote to you about. Ships rolled for local framing.
+- **24" × 36" framed, $214.** Arrives ready to hang, in gold, cherry, beaded mahogany, black red oak, or ornate silver.
+- **36" × 54" rolled, $324.** The largest. A centerpiece for a chapel, shrine, or parish hall.
+
+Every size uses the same image: created in Mexico from a scan of the original tilma, printed on canvas, usually in the USA, with two Mexican certificates included. Shipping is free to the 50 U.S. states and Puerto Rico.
+
+[**Compare the sizes →**](https://primosmaternos.com/canvas-sizes?utm_source=gmail&utm_medium=email&utm_campaign=parish-outreach-2026&utm_content=a-5)
+
+Thanks,
+Peace Bill
+
+William F. Leonard
+Saxon Enterprises, Inc. — dba Primos Maternos
+15 Shea Ln, Tinton Falls, NJ 07724
+wfleonard@primosmaternos.com · 732-673-4260$tpl$, updated_at = NOW()
+ WHERE slug = $tpl$a-5$tpl$ AND md5(body) = 'f0f7374bb868361133a5e8c2d5eba2ec';
+
+UPDATE mail_templates SET subject = $tpl$To have the canvas up by December 12$tpl$, preview = $tpl$Each canvas ships in 5–10 business days, plus a few days in transit. Here is what one family wrote when theirs arrived.$tpl$,
+  body = $tpl$Dear @firstname,
+
+A practical note. If @parishname would like the image in place for the December 12 feast, now is the time to order. Each canvas is made to order and ships within 5–10 business days, plus a few days in transit, so it is safest to order about three weeks ahead.
+
+One family in Glen Rock, New Jersey sent us this photo of their 24" × 36" gold-framed canvas, with a note I think a parish will appreciate:
+
+[![Gold-framed Our Lady of Guadalupe canvas hanging in a family's front entryway above a home altar with pink roses](https://primosmaternos.com/reviews/matthew-entryway.jpg)](https://primosmaternos.com/reviews/matthew-glen-rock-nj?utm_source=gmail&utm_medium=email&utm_campaign=parish-outreach-2026&utm_content=a-7-img)
+
+> "We would be honored if you used the photo to help encourage people to display Our Lady of Guadalupe in their parishes and homes."
+> — Matthew, Glen Rock, NJ
+
+**From $57 to $324, framed or rolled, with free shipping to the 50 U.S. states and Puerto Rico.** Created in Mexico from a scan of the original tilma, printed on canvas, usually in the USA, with two Mexican certificates included.
+
+[**Order for @parishname →**](https://primosmaternos.com/parishes?utm_source=gmail&utm_medium=email&utm_campaign=parish-outreach-2026&utm_content=a-7)
+
+Thanks,
+Peace Bill
+
+William F. Leonard
+Saxon Enterprises, Inc. — dba Primos Maternos
+15 Shea Ln, Tinton Falls, NJ 07724
+wfleonard@primosmaternos.com · 732-673-4260$tpl$, updated_at = NOW()
+ WHERE slug = $tpl$a-7$tpl$ AND md5(body) = '7df978ed59344306fd14cc09b351734e';
+
+UPDATE mail_templates SET subject = $tpl$After December 12: the road to 2031$tpl$, preview = $tpl$The Jubilee Year runs to October 2027, and Mexico is already preparing for the 500th anniversary. My last note on this.$tpl$,
+  body = $tpl$Dear @firstname,
+
+This is my last note on the canvas. I'll leave it with something to look ahead to.
+
+The Jubilee Year for Our Lady of Guadalupe runs through October 12, 2027. After that comes the 500th anniversary of the apparitions in 2031, and Mexico City has already named Father Eduardo Chávez, postulator of Saint Juan Diego's cause, to lead its preparations. A parish dedicated to her has five years of reasons to keep her image in front of the people.
+
+[Read: Counting Down to 500 Years →](https://primosmaternos.com/blog/500th-anniversary-2031?utm_source=gmail&utm_medium=email&utm_campaign=parish-outreach-2026&utm_content=a-8b)
+
+If @parishname would like the image for a shrine, a hall, a classroom, or a December procession next year, it will be here. The image was created in Mexico from a scan of the original tilma, the canvas is usually printed in the USA, and two Mexican certificates are included with every order.
+
+[**See the canvases for parishes →**](https://primosmaternos.com/parishes?utm_source=gmail&utm_medium=email&utm_campaign=parish-outreach-2026&utm_content=a-8)
+
+For several canvases at once, for a diocese, a school, or gifts for parish volunteers, reply to this email or text me at 732-673-4260 and I'll put together a bulk quote.
+
+Thank you for your time this season, and blessings on @parishname for the feast.
+
+Thanks,
+Peace Bill
+
+William F. Leonard
+Saxon Enterprises, Inc. — dba Primos Maternos
+15 Shea Ln, Tinton Falls, NJ 07724
+wfleonard@primosmaternos.com · 732-673-4260$tpl$, updated_at = NOW()
+ WHERE slug = $tpl$a-8$tpl$ AND md5(body) = '2c1615687d8408cd172c399650c68817';
+
+UPDATE mail_templates SET subject = $tpl$An authentic Our Lady of Guadalupe canvas for your ministry$tpl$, preview = $tpl$24×36 rolled canvas, image from the 1998-certified digital archive of the Sacred Original, usually printed in the USA. Two Mexican certificates. $114 with free shipping.$tpl$,
+  body = $tpl$Dear @firstname,
+
+I'm writing to the @contactrole at @parishname in @city, @state because your parish's Guadalupe and Hispanic ministry may find this useful.
+
+Primos Maternos offers a 24" × 36" rolled canvas reproduction of the tilma of Saint Juan Diego. The image comes from a digital archive of the Sacred Original, which Cardinal Norberto Rivera Carrera, Archbishop Primate of Mexico, certified on December 12, 1998 as a faithful reproduction. The canvas is usually printed in the USA on archival stock at 287.5 pixels per inch, with nothing enlarged to fill it. Both Mexican certifications come with every order, and both are published in full at [primosmaternos.com/authenticity](https://primosmaternos.com/authenticity) so you can read them before you decide.
+
+**$114 per canvas. Free shipping to the 50 U.S. states and Puerto Rico.**
+
+The timing is worth noting — Pope Leo XIV has opened a Jubilee Year for Our Lady of Guadalupe, running October 12, 2026 through October 12, 2027, marking 50 years since the tilma was carried into the current New Basilica. A good year to have the image on the ministry wall or in the parish's Guadalupe shrine.
+
+[**See the canvas →**](https://primosmaternos.com/parishes?utm_source=gmail&utm_medium=email&utm_campaign=parish-outreach-2026&utm_content=b-1)
+
+Thanks,
+Peace Bill
+
+William F. Leonard
+Saxon Enterprises, Inc. — dba Primos Maternos
+15 Shea Ln, Tinton Falls, NJ 07724
+wfleonard@primosmaternos.com · 732-673-4260$tpl$, updated_at = NOW()
+ WHERE slug = $tpl$b-1$tpl$ AND md5(body) = '60f14857670510da30312217e71ddc03';
+
+UPDATE mail_templates SET subject = $tpl$What the Aztecs read in the Guadalupe image$tpl$, preview = $tpl$Every fold, sash, and star was a message. A short read for your ministry or December 12 preparation.$tpl$,
+  body = $tpl$Dear @firstname,
+
+Not a sales email — just an article your Guadalupe ministry may find useful for catechesis, a bulletin insert, or December 12 preparation.
+
+Spanish missionaries preached in Mexico for ten years before the tilma with almost no result. In the ten years after Juan Diego opened his cloak in front of the bishop, roughly nine million Aztecs were baptized. Historians of the image now understand why: to the Aztecs the image was a codex, written in symbols they read at a glance.
+
+The mestiza face anticipating a race that didn't yet exist. Hair parted in the middle with no tie — an Aztec sign for a pregnant virgin. The black sash — the Aztec maternity belt. The four-petaled Nahui Ollin over the womb — the Aztec glyph for the presence of God. The stars on her mantle matching the actual sky over Mexico City on the morning of December 12, 1531.
+
+Full breakdown with sources, about seven minutes of reading:
+
+[**Read: A Codex in the Image →**](https://primosmaternos.com/blog/codex-symbols?utm_source=gmail&utm_medium=email&utm_campaign=parish-outreach-2026&utm_content=b-2)
+
+For ministries that would like the image itself, we make a 24" × 36" rolled canvas — usually printed in the USA from the same 1998-certified digital archive of the Sacred Original — available for $114, with free U.S. shipping and both Mexican certifications.
+
+[See the image →](https://primosmaternos.com/parishes?utm_source=gmail&utm_medium=email&utm_campaign=parish-outreach-2026&utm_content=b-2b)
+
+Thanks,
+Peace Bill
+
+William F. Leonard
+Saxon Enterprises, Inc. — dba Primos Maternos
+15 Shea Ln, Tinton Falls, NJ 07724
+wfleonard@primosmaternos.com · 732-673-4260$tpl$, updated_at = NOW()
+ WHERE slug = $tpl$b-2$tpl$ AND md5(body) = 'd206be2613242298f017040a8b7e7ca3';
+
+UPDATE mail_templates SET subject = $tpl$Ideas for the Guadalupe canvas at @parishname$tpl$, preview = $tpl$Shrine, ministry room, Dec 12 procession, religious education, raffle — six ways parishes have used it.$tpl$,
+  body = $tpl$Dear @firstname,
+
+A last note, then I'll stop.
+
+The 24" × 36" rolled canvas we make has been ordered by parish ministries for:
+
+- The parish's Guadalupe shrine
+- December 12 processions and vigil Masses
+- Hispanic ministry meeting spaces and offices
+- Religious education classrooms — especially for December catechesis
+- The rectory or parish office
+- Fundraising raffles for the ministry
+
+With the Jubilee Year opening October 12 and the feast day on December 12, this is a natural year to add the image somewhere in the parish that doesn't have it yet.
+
+**$114 per canvas. Free shipping to the 50 U.S. states and Puerto Rico. Usually printed in the USA. Both Mexican certifications included. Ships rolled, ready for local framing.**
+
+[**Order for @parishname →**](https://primosmaternos.com/parishes?utm_source=gmail&utm_medium=email&utm_campaign=parish-outreach-2026&utm_content=b-3)
+
+Ordering more than one? Reply to this email or text me at 732-673-4260 for a bulk quote.
+
+Thanks,
+Peace Bill
+
+William F. Leonard
+Saxon Enterprises, Inc. — dba Primos Maternos
+15 Shea Ln, Tinton Falls, NJ 07724
+wfleonard@primosmaternos.com · 732-673-4260$tpl$, updated_at = NOW()
+ WHERE slug = $tpl$b-3$tpl$ AND md5(body) = 'bbf97fb9b723acc70fd1e31cda927da9';
+
+UPDATE mail_templates SET subject = $tpl$An authentic Our Lady of Guadalupe canvas for @schoolname$tpl$, preview = $tpl$24×36 rolled canvas from the 1998-certified digital archive of the Sacred Original. $114 each, bulk pricing for multiple classrooms.$tpl$,
+  body = $tpl$Dear @firstname,
+
+I'm writing to the @contactrole at @schoolname in @city, @state because the students you teach may find the image of Our Lady of Guadalupe especially meaningful this year.
+
+Primos Maternos offers a 24" × 36" rolled canvas reproduction of the tilma of Saint Juan Diego. The image comes from a digital archive of the Sacred Original, which Cardinal Norberto Rivera Carrera, Archbishop Primate of Mexico, certified on December 12, 1998 as a faithful reproduction. The canvas is usually printed in the USA on archival stock at 287.5 pixels per inch, with nothing enlarged to fill it. Both Mexican certifications come with every order, and both are published in full at [primosmaternos.com/authenticity](https://primosmaternos.com/authenticity) so you can read them before you decide.
+
+**$114 per canvas. Free shipping to the 50 U.S. states and Puerto Rico. Bulk quotes for multiple classrooms.**
+
+The year is well-timed: Pope Leo XIV has opened a Jubilee Year for Our Lady of Guadalupe (October 12, 2026 through October 12, 2027) marking 50 years since the tilma was transferred into the current New Basilica in Mexico City. It runs through the entire school year and into next.
+
+[**See it for your school →**](https://primosmaternos.com/schools?utm_source=gmail&utm_medium=email&utm_campaign=school-outreach-2026&utm_content=c-1)
+
+Thanks,
+Peace Bill
+
+William F. Leonard
+Saxon Enterprises, Inc. — dba Primos Maternos
+15 Shea Ln, Tinton Falls, NJ 07724
+wfleonard@primosmaternos.com · 732-673-4260$tpl$, updated_at = NOW()
+ WHERE slug = $tpl$c-1$tpl$ AND md5(body) = '9a5a67997fe762c2cff145b0b477c247';
+
+UPDATE mail_templates SET subject = $tpl$Two Guadalupe resources for your Dec 12 lesson plans$tpl$, preview = $tpl$Symbolism the Aztecs read, and the science that cannot explain the tilma. Free reading for religion, history, and Spanish classes.$tpl$,
+  body = $tpl$Dear @firstname,
+
+Not a sales email — two short reads your religion, history, or Spanish teachers may find useful for the Dec 12 unit or Advent programming.
+
+**A Codex in the Image** — what an Aztec saw in the tilma at a glance in 1531. The mestiza face anticipating a race that didn't yet exist. Hair parted and untied (the Aztec sign for a pregnant virgin). The black sash (maternity belt). The four-petaled Nahui Ollin over the womb (the Aztec glyph for the presence of God). The stars on her mantle matching the actual sky over Mexico City on the morning of December 12, 1531. Nine million baptisms in ten years.
+[Read →](https://primosmaternos.com/blog/codex-symbols?utm_source=gmail&utm_medium=email&utm_campaign=school-outreach-2026&utm_content=c-2a)
+
+**What Science Cannot Explain About the Tilma** — a cactus-fiber cloak that should have decayed in 20 years, still intact after 495. Nobel chemist Richard Kuhn on the pigments. Callahan and Smith's infrared analysis at NASA. Thirteen human figures found in the pupils of the eyes by a Cornell-trained IBM engineer. Faith-and-science material for high school religion or philosophy.
+[Read →](https://primosmaternos.com/blog/tilma-science?utm_source=gmail&utm_medium=email&utm_campaign=school-outreach-2026&utm_content=c-2b)
+
+Both are free to link in your LMS or share in a bulletin.
+
+For schools that would like the image itself in the classroom, we make a 24" × 36" rolled canvas — usually printed in the USA from the same 1998-certified digital archive of the Sacred Original — for $114 with free U.S. shipping and both Mexican certifications. Bulk pricing for multiple classrooms.
+
+[See it for your school →](https://primosmaternos.com/schools?utm_source=gmail&utm_medium=email&utm_campaign=school-outreach-2026&utm_content=c-2c)
+
+Thanks,
+Peace Bill
+
+William F. Leonard
+Saxon Enterprises, Inc. — dba Primos Maternos
+15 Shea Ln, Tinton Falls, NJ 07724
+wfleonard@primosmaternos.com · 732-673-4260$tpl$, updated_at = NOW()
+ WHERE slug = $tpl$c-2$tpl$ AND md5(body) = '5170bd42f21cfeb2aa90b4d39f87f986';
+
+UPDATE mail_templates SET subject = $tpl$Ideas for the Guadalupe canvas at @schoolname$tpl$, preview = $tpl$Classrooms, chapel, hallway, gym, graduation gift — nine places schools have put it, plus how bulk quotes work.$tpl$,
+  body = $tpl$Dear @firstname,
+
+A last note.
+
+The 24" × 36" rolled canvas we make has been ordered by Catholic schools for:
+
+- Religion education classrooms (one per teacher — most common)
+- The school chapel or prayer room
+- Main hallway or lobby
+- Library beside a Marian book display or Latin American history section
+- Cafeteria or student commons for December
+- Faculty lounge and administrative offices
+- Dec 12 processions and school Mass
+- Graduation gift or class legacy — framed and installed permanently
+- Diocesan bulk orders across multiple schools
+
+**$114 per canvas. Free shipping. Usually printed in the USA. Both Mexican certifications, published in full on the site. Bulk quotes on request.**
+
+If @schoolname is thinking about outfitting more than one classroom — a typical order is 5 to 15 for a religion department — reply to this email or text me at 732-673-4260 for a bulk quote. Purchase orders accepted.
+
+[**Order for @schoolname →**](https://primosmaternos.com/schools?utm_source=gmail&utm_medium=email&utm_campaign=school-outreach-2026&utm_content=c-3)
+
+Thanks,
+Peace Bill
+
+William F. Leonard
+Saxon Enterprises, Inc. — dba Primos Maternos
+15 Shea Ln, Tinton Falls, NJ 07724
+wfleonard@primosmaternos.com · 732-673-4260$tpl$, updated_at = NOW()
+ WHERE slug = $tpl$c-3$tpl$ AND md5(body) = '2071272b2c644e8889c1a2e9f699b3bd';
+
+UPDATE mail_templates SET subject = $tpl$A Jubilee-year Guadalupe canvas for every parish in the @diocesename$tpl$, preview = $tpl$Documented 24×36 tilma reproduction, bulk pricing, PO invoicing. Written quote in one business day.$tpl$,
+  body = $tpl$Dear @firstname,
+
+I'm writing to the @contactrole at the @diocesename because the Guadalupe Jubilee Year Pope Leo XIV opened on October 12 offers a natural occasion for a diocesan-wide initiative.
+
+Primos Maternos produces a 24" × 36" canvas reproduction of the tilma of Saint Juan Diego. The image comes from a digital archive of the Sacred Original, which Cardinal Norberto Rivera Carrera, Archbishop Primate of Mexico, certified on December 12, 1998 as a faithful reproduction. The canvas is usually printed in the USA on archival stock at 287.5 pixels per inch, with nothing enlarged to fill it. Both Mexican certifications come with every order, and both are published in full at [primosmaternos.com/authenticity](https://primosmaternos.com/authenticity) so you can read them before you decide.
+
+At the diocesan scale — for example, one canvas per parish across the @diocesename's @parishcount parishes — the pricing works out to a per-piece cost well below retail, on a single PO, with either single-address delivery to the chancery or split-shipping to each parish.
+
+Common diocesan uses:
+
+- A Jubilee-year gift to every parish, distributed with a bishop-signed card
+- Catholic school system rollout — one canvas per religion classroom
+- Hispanic Ministry office distribution at deanery meetings and retreats
+- Ordination, installation, and jubilee gifts for clergy
+
+Written quote within one business day of your reply. Purchase orders accepted from established diocesan offices — Net 30 standard.
+
+[**See the diocesan program page →**](https://primosmaternos.com/dioceses?utm_source=gmail&utm_medium=email&utm_campaign=diocesan-outreach-2026&utm_content=d-1)
+
+Or reply to this email with an approximate quantity and target delivery date and I'll return a quote directly.
+
+Thanks,
+Peace Bill
+
+William F. Leonard
+Saxon Enterprises, Inc. — dba Primos Maternos
+15 Shea Ln, Tinton Falls, NJ 07724
+wfleonard@primosmaternos.com · 732-673-4260$tpl$, updated_at = NOW()
+ WHERE slug = $tpl$d-1$tpl$ AND md5(body) = '9bb59a7df95331ea48075a913948f6c9';
+
+UPDATE mail_templates SET subject = $tpl$Order by Nov 20 for December 12 delivery$tpl$, preview = $tpl$The Guadalupe canvas gift guide is up. Framed, rolled, and gallery wrap — from $57.$tpl$,
+  body = $tpl$Dear @firstname,
+
+Two devotional dates are coming up faster than you'd think.
+
+- **December 12** — the feast of Our Lady of Guadalupe
+- **December 3–11** — the traditional Novena leading into it
+
+If you're planning to give the tilma canvas as a gift for the feast, or to have it on your own wall for the Novena, order in November. Each canvas is printed and then framed or rolled for that order, which takes five to ten business days before it even reaches the carrier.
+
+- **December 12 feast** — order by **November 20**, or by **November 13** for a rolled canvas you still have to stretch or frame
+- **Christmas** — order by **December 4**
+- **Three Kings Day** — order by **December 16**
+
+The full gift guide is up:
+
+[**See the gift guide →**](https://primosmaternos.com/gifts?utm_source=gmail&utm_medium=email&utm_campaign=holiday-2026&utm_content=1)
+
+Eight SKUs, from a $57 gallery wrap to a $324 large rolled canvas, with five framed 24"×36" options in the middle at $214. The image comes from a digital archive of the Sacred Original, certified in Mexico in 1998 as a faithful reproduction, and both certifications ship with every order. You don't have to take that on trust: [we publish both certificates in full](https://primosmaternos.com/authenticity), alongside crops of the face, the stars and the weave cut from the actual print file at full size. Canvases are usually printed in the USA on archival stock. Free U.S. shipping, 30 days to return.
+
+Thanks,
+Peace Bill
+
+William F. Leonard
+Saxon Enterprises, Inc. — dba Primos Maternos
+15 Shea Ln, Tinton Falls, NJ 07724$tpl$, updated_at = NOW()
+ WHERE slug = $tpl$holiday-1$tpl$ AND md5(body) = 'c53817ed9a267731042db7e1c16b70ae';
+
+UPDATE mail_templates SET subject = $tpl$For the person who already has "everything Guadalupe"$tpl$, preview = $tpl$Three price bands, six recipients, one image. Four days left to order for the feast.$tpl$,
+  body = $tpl$Dear @firstname,
+
+No discount code. No manufactured panic. Just a real deadline: November 20.
+
+Just this: the image comes from a digital archive of the Sacred Original, certified in Mexico in 1998 as a faithful reproduction, and [both certificates are published in full](https://primosmaternos.com/authenticity). The canvas is usually printed in the USA on archival stock at 287.5 pixels per inch, and it lasts. The 24"×36" framed at $214 is the piece most people give — ready to hang the moment it's unwrapped, five frame styles to match the recipient's home.
+
+Not sure which size? The [size guide](https://primosmaternos.com/canvas-sizes) gives the viewing distance and hanging height for each one, which is usually what settles it.
+
+Some ideas for who to give it to:
+
+- Grandparents or parents with roots in Mexico or Latin America
+- A newlywed couple's first apartment (the $57 gallery wrap fits any wall)
+- A godchild at confirmation
+- A pastor's rectory or a religious sister's cell
+- The family member who hosts the Dec 12 celebration every year
+
+[**Pick a canvas →**](https://primosmaternos.com/gifts?utm_source=gmail&utm_medium=email&utm_campaign=holiday-2026&utm_content=2)
+
+Order by Nov 20 for December 12 delivery.
+
+Thanks,
+Peace Bill
+
+William F. Leonard
+Saxon Enterprises, Inc. — dba Primos Maternos
+15 Shea Ln, Tinton Falls, NJ 07724
+wfleonard@primosmaternos.com · 732-673-4260$tpl$, updated_at = NOW()
+ WHERE slug = $tpl$holiday-2$tpl$ AND md5(body) = 'd21f99b2dfaa05c88b22989c98ba3a89';
+
+UPDATE mail_templates SET subject = $tpl$Ordering the Guadalupe canvas from outside the US$tpl$, preview = $tpl$Our canvases are on eBay, which ships internationally and handles customs.$tpl$,
+  body = $tpl$Dear @firstname,
+
+Thank you for your interest in our Our Lady of Guadalupe canvas. Our website checkout ships to the 50 U.S. states and Puerto Rico only, but the same canvases are listed on eBay, which ships internationally and handles customs and import charges at checkout.
+
+- [24" × 36" rolled canvas](https://www.ebay.com/itm/184136879559)
+- [36" × 54" rolled canvas](https://www.ebay.com/itm/184670577846)
+- [24" × 36" gold frame](https://www.ebay.com/itm/184779375228)
+- [24" × 36" cherry frame](https://www.ebay.com/itm/184779364948)
+- [24" × 36" beaded mahogany frame](https://www.ebay.com/itm/184779363392)
+- [24" × 36" black red oak frame](https://www.ebay.com/itm/184779367663)
+- [24" × 36" silver ornate frame](https://www.ebay.com/itm/184779359135)
+
+It is the same canvas we sell here: image created in Mexico from a scan of the original tilma, canvas usually printed in the USA, two Mexican certificates included.
+
+If you have any questions or concerns, feel free to reach out to me.
+
+Thanks,
+Peace Bill
+
+William F. Leonard
+Saxon Enterprises, Inc. — dba Primos Maternos
+15 Shea Ln, Tinton Falls, NJ 07724
+wfleonard@primosmaternos.com · 732-673-4260$tpl$, updated_at = NOW()
+ WHERE slug = $tpl$intl-1$tpl$ AND md5(body) = '2e1c4778fef2532b837cfbbcc7b4fc75';
+
 INSERT INTO mail_templates (slug, name, segment, position, subject, preview, body) VALUES (
   $tpl$a-1$tpl$, $tpl$A · Email 1 — Introduction / authenticity$tpl$, $tpl$A$tpl$, 1,
   $tpl$An authentic Our Lady of Guadalupe canvas for @parishname$tpl$,
-  $tpl$24×36 rolled canvas, image from the 1998-certified digital archive of the Sacred Original, printed in the USA. Two Mexican certificates. $114 with free shipping.$tpl$,
+  $tpl$24×36 rolled canvas, image from the 1998-certified digital archive of the Sacred Original, usually printed in the USA. Two Mexican certificates. $114 with free shipping.$tpl$,
   $tpl$Dear @firstname,
 
 I'm writing because @parishname in @city, @state is dedicated to Our Lady of Guadalupe, and I wanted you to know about something that may be useful for your parish or ministry.
 
-Primos Maternos offers a 24" × 36" rolled canvas reproduction of the tilma of Saint Juan Diego. The image comes from a digital archive of the Sacred Original, which Cardinal Norberto Rivera Carrera, Archbishop Primate of Mexico, certified on December 12, 1998 as a faithful reproduction. The canvas is printed in the USA on archival stock at 287.5 pixels per inch, with nothing enlarged to fill it. Both Mexican certifications come with every order, and both are published in full at [primosmaternos.com/authenticity](https://primosmaternos.com/authenticity) so you can read them before you decide.
+Primos Maternos offers a 24" × 36" rolled canvas reproduction of the tilma of Saint Juan Diego. The image comes from a digital archive of the Sacred Original, which Cardinal Norberto Rivera Carrera, Archbishop Primate of Mexico, certified on December 12, 1998 as a faithful reproduction. The canvas is usually printed in the USA on archival stock at 287.5 pixels per inch, with nothing enlarged to fill it. Both Mexican certifications come with every order, and both are published in full at [primosmaternos.com/authenticity](https://primosmaternos.com/authenticity) so you can read them before you decide.
 
 **$114 per canvas. Free shipping to the 50 U.S. states and Puerto Rico.**
 
@@ -65,7 +531,7 @@ Both are published in full, with the Spanish transcribed and translated:
 
 The same page says what the documents do *not* establish, which I think matters as much. They do not mean that Cardinal Rivera examined any canvas printed since, that any canvas sold today was individually blessed, or that the Church endorses our business. Primos Maternos came under its current ownership in 2005, years after these events, and we present what survives rather than filling the gaps.
 
-Our canvases are printed in the United States and ship rolled, at **$114 with free shipping to the 50 states and Puerto Rico**.
+Our canvases are usually printed in the United States and ship rolled, at **$114 with free shipping to the 50 states and Puerto Rico**.
 
 Thanks,
 Peace Bill
@@ -92,7 +558,7 @@ Full breakdown with sources, in about seven minutes of reading:
 
 [**Read: A Codex in the Image →**](https://primosmaternos.com/blog/codex-symbols?utm_source=gmail&utm_medium=email&utm_campaign=parish-outreach-2026&utm_content=a-3)
 
-For parishes and ministries that would like the image itself, we make a 24" × 36" rolled canvas — printed in the USA from the same 1998-certified digital archive of the Sacred Original — available for $114, with free U.S. shipping and both Mexican certifications.
+For parishes and ministries that would like the image itself, we make a 24" × 36" rolled canvas — usually printed in the USA from the same 1998-certified digital archive of the Sacred Original — available for $114, with free U.S. shipping and both Mexican certifications.
 
 [See the image →](https://primosmaternos.com/parishes?utm_source=gmail&utm_medium=email&utm_campaign=parish-outreach-2026&utm_content=a-3b)
 
@@ -133,7 +599,7 @@ For a parish weighing an image for a church, chapel, school or ministry space, t
 
 [Read the certifications and the English translations →](https://primosmaternos.com/authenticity?utm_source=gmail&utm_medium=email&utm_campaign=parish-outreach-2026&utm_content=a-4b)
 
-**$114 per canvas. Free shipping to the 50 U.S. states and Puerto Rico. Printed in the USA. Both Mexican certifications included. Ships rolled, ready for local framing.**
+**$114 per canvas. Free shipping to the 50 U.S. states and Puerto Rico. Usually printed in the USA. Both Mexican certifications included. Ships rolled, ready for local framing.**
 
 [**Order for @parishname →**](https://primosmaternos.com/parishes?utm_source=gmail&utm_medium=email&utm_campaign=parish-outreach-2026&utm_content=a-4)
 
@@ -163,7 +629,7 @@ Since I last wrote, a few pastors have asked whether the canvas comes in anythin
 - **24" × 36" framed, $214.** Arrives ready to hang, in gold, cherry, beaded mahogany, black red oak, or ornate silver.
 - **36" × 54" rolled, $324.** The largest. A centerpiece for a chapel, shrine, or parish hall.
 
-Every size uses the same image: created in Mexico from a scan of the original tilma, printed on canvas in the USA, with two Mexican certificates included. Shipping is free to the 50 U.S. states and Puerto Rico.
+Every size uses the same image: created in Mexico from a scan of the original tilma, printed on canvas, usually in the USA, with two Mexican certificates included. Shipping is free to the 50 U.S. states and Puerto Rico.
 
 [**Compare the sizes →**](https://primosmaternos.com/canvas-sizes?utm_source=gmail&utm_medium=email&utm_campaign=parish-outreach-2026&utm_content=a-5)
 
@@ -218,7 +684,7 @@ One family in Glen Rock, New Jersey sent us this photo of their 24" × 36" gold-
 > "We would be honored if you used the photo to help encourage people to display Our Lady of Guadalupe in their parishes and homes."
 > — Matthew, Glen Rock, NJ
 
-**From $57 to $324, framed or rolled, with free shipping to the 50 U.S. states and Puerto Rico.** Created in Mexico from a scan of the original tilma, printed on canvas in the USA, with two Mexican certificates included.
+**From $57 to $324, framed or rolled, with free shipping to the 50 U.S. states and Puerto Rico.** Created in Mexico from a scan of the original tilma, printed on canvas, usually in the USA, with two Mexican certificates included.
 
 [**Order for @parishname →**](https://primosmaternos.com/parishes?utm_source=gmail&utm_medium=email&utm_campaign=parish-outreach-2026&utm_content=a-7)
 
@@ -243,7 +709,7 @@ The Jubilee Year for Our Lady of Guadalupe runs through October 12, 2027. After 
 
 [Read: Counting Down to 500 Years →](https://primosmaternos.com/blog/500th-anniversary-2031?utm_source=gmail&utm_medium=email&utm_campaign=parish-outreach-2026&utm_content=a-8b)
 
-If @parishname would like the image for a shrine, a hall, a classroom, or a December procession next year, it will be here. The image was created in Mexico from a scan of the original tilma, the canvas is printed in the USA, and two Mexican certificates are included with every order.
+If @parishname would like the image for a shrine, a hall, a classroom, or a December procession next year, it will be here. The image was created in Mexico from a scan of the original tilma, the canvas is usually printed in the USA, and two Mexican certificates are included with every order.
 
 [**See the canvases for parishes →**](https://primosmaternos.com/parishes?utm_source=gmail&utm_medium=email&utm_campaign=parish-outreach-2026&utm_content=a-8)
 
@@ -263,12 +729,12 @@ wfleonard@primosmaternos.com · 732-673-4260$tpl$
 INSERT INTO mail_templates (slug, name, segment, position, subject, preview, body) VALUES (
   $tpl$b-1$tpl$, $tpl$B · Email 1 — Introduction / authenticity$tpl$, $tpl$B$tpl$, 1,
   $tpl$An authentic Our Lady of Guadalupe canvas for your ministry$tpl$,
-  $tpl$24×36 rolled canvas, image from the 1998-certified digital archive of the Sacred Original, printed in the USA. Two Mexican certificates. $114 with free shipping.$tpl$,
+  $tpl$24×36 rolled canvas, image from the 1998-certified digital archive of the Sacred Original, usually printed in the USA. Two Mexican certificates. $114 with free shipping.$tpl$,
   $tpl$Dear @firstname,
 
 I'm writing to the @contactrole at @parishname in @city, @state because your parish's Guadalupe and Hispanic ministry may find this useful.
 
-Primos Maternos offers a 24" × 36" rolled canvas reproduction of the tilma of Saint Juan Diego. The image comes from a digital archive of the Sacred Original, which Cardinal Norberto Rivera Carrera, Archbishop Primate of Mexico, certified on December 12, 1998 as a faithful reproduction. The canvas is printed in the USA on archival stock at 287.5 pixels per inch, with nothing enlarged to fill it. Both Mexican certifications come with every order, and both are published in full at [primosmaternos.com/authenticity](https://primosmaternos.com/authenticity) so you can read them before you decide.
+Primos Maternos offers a 24" × 36" rolled canvas reproduction of the tilma of Saint Juan Diego. The image comes from a digital archive of the Sacred Original, which Cardinal Norberto Rivera Carrera, Archbishop Primate of Mexico, certified on December 12, 1998 as a faithful reproduction. The canvas is usually printed in the USA on archival stock at 287.5 pixels per inch, with nothing enlarged to fill it. Both Mexican certifications come with every order, and both are published in full at [primosmaternos.com/authenticity](https://primosmaternos.com/authenticity) so you can read them before you decide.
 
 **$114 per canvas. Free shipping to the 50 U.S. states and Puerto Rico.**
 
@@ -301,7 +767,7 @@ Full breakdown with sources, about seven minutes of reading:
 
 [**Read: A Codex in the Image →**](https://primosmaternos.com/blog/codex-symbols?utm_source=gmail&utm_medium=email&utm_campaign=parish-outreach-2026&utm_content=b-2)
 
-For ministries that would like the image itself, we make a 24" × 36" rolled canvas — printed in the USA from the same 1998-certified digital archive of the Sacred Original — available for $114, with free U.S. shipping and both Mexican certifications.
+For ministries that would like the image itself, we make a 24" × 36" rolled canvas — usually printed in the USA from the same 1998-certified digital archive of the Sacred Original — available for $114, with free U.S. shipping and both Mexican certifications.
 
 [See the image →](https://primosmaternos.com/parishes?utm_source=gmail&utm_medium=email&utm_campaign=parish-outreach-2026&utm_content=b-2b)
 
@@ -333,7 +799,7 @@ The 24" × 36" rolled canvas we make has been ordered by parish ministries for:
 
 With the Jubilee Year opening October 12 and the feast day on December 12, this is a natural year to add the image somewhere in the parish that doesn't have it yet.
 
-**$114 per canvas. Free shipping to the 50 U.S. states and Puerto Rico. Printed in the USA. Both Mexican certifications included. Ships rolled, ready for local framing.**
+**$114 per canvas. Free shipping to the 50 U.S. states and Puerto Rico. Usually printed in the USA. Both Mexican certifications included. Ships rolled, ready for local framing.**
 
 [**Order for @parishname →**](https://primosmaternos.com/parishes?utm_source=gmail&utm_medium=email&utm_campaign=parish-outreach-2026&utm_content=b-3)
 
@@ -356,7 +822,7 @@ INSERT INTO mail_templates (slug, name, segment, position, subject, preview, bod
 
 I'm writing to the @contactrole at @schoolname in @city, @state because the students you teach may find the image of Our Lady of Guadalupe especially meaningful this year.
 
-Primos Maternos offers a 24" × 36" rolled canvas reproduction of the tilma of Saint Juan Diego. The image comes from a digital archive of the Sacred Original, which Cardinal Norberto Rivera Carrera, Archbishop Primate of Mexico, certified on December 12, 1998 as a faithful reproduction. The canvas is printed in the USA on archival stock at 287.5 pixels per inch, with nothing enlarged to fill it. Both Mexican certifications come with every order, and both are published in full at [primosmaternos.com/authenticity](https://primosmaternos.com/authenticity) so you can read them before you decide.
+Primos Maternos offers a 24" × 36" rolled canvas reproduction of the tilma of Saint Juan Diego. The image comes from a digital archive of the Sacred Original, which Cardinal Norberto Rivera Carrera, Archbishop Primate of Mexico, certified on December 12, 1998 as a faithful reproduction. The canvas is usually printed in the USA on archival stock at 287.5 pixels per inch, with nothing enlarged to fill it. Both Mexican certifications come with every order, and both are published in full at [primosmaternos.com/authenticity](https://primosmaternos.com/authenticity) so you can read them before you decide.
 
 **$114 per canvas. Free shipping to the 50 U.S. states and Puerto Rico. Bulk quotes for multiple classrooms.**
 
@@ -389,7 +855,7 @@ Not a sales email — two short reads your religion, history, or Spanish teacher
 
 Both are free to link in your LMS or share in a bulletin.
 
-For schools that would like the image itself in the classroom, we make a 24" × 36" rolled canvas — printed in the USA from the same 1998-certified digital archive of the Sacred Original — for $114 with free U.S. shipping and both Mexican certifications. Bulk pricing for multiple classrooms.
+For schools that would like the image itself in the classroom, we make a 24" × 36" rolled canvas — usually printed in the USA from the same 1998-certified digital archive of the Sacred Original — for $114 with free U.S. shipping and both Mexican certifications. Bulk pricing for multiple classrooms.
 
 [See it for your school →](https://primosmaternos.com/schools?utm_source=gmail&utm_medium=email&utm_campaign=school-outreach-2026&utm_content=c-2c)
 
@@ -422,7 +888,7 @@ The 24" × 36" rolled canvas we make has been ordered by Catholic schools for:
 - Graduation gift or class legacy — framed and installed permanently
 - Diocesan bulk orders across multiple schools
 
-**$114 per canvas. Free shipping. Printed in the USA. Both Mexican certifications, published in full on the site. Bulk quotes on request.**
+**$114 per canvas. Free shipping. Usually printed in the USA. Both Mexican certifications, published in full on the site. Bulk quotes on request.**
 
 If @schoolname is thinking about outfitting more than one classroom — a typical order is 5 to 15 for a religion department — reply to this email or text me at 732-673-4260 for a bulk quote. Purchase orders accepted.
 
@@ -445,7 +911,7 @@ INSERT INTO mail_templates (slug, name, segment, position, subject, preview, bod
 
 I'm writing to the @contactrole at the @diocesename because the Guadalupe Jubilee Year Pope Leo XIV opened on October 12 offers a natural occasion for a diocesan-wide initiative.
 
-Primos Maternos produces a 24" × 36" canvas reproduction of the tilma of Saint Juan Diego. The image comes from a digital archive of the Sacred Original, which Cardinal Norberto Rivera Carrera, Archbishop Primate of Mexico, certified on December 12, 1998 as a faithful reproduction. The canvas is printed in the USA on archival stock at 287.5 pixels per inch, with nothing enlarged to fill it. Both Mexican certifications come with every order, and both are published in full at [primosmaternos.com/authenticity](https://primosmaternos.com/authenticity) so you can read them before you decide.
+Primos Maternos produces a 24" × 36" canvas reproduction of the tilma of Saint Juan Diego. The image comes from a digital archive of the Sacred Original, which Cardinal Norberto Rivera Carrera, Archbishop Primate of Mexico, certified on December 12, 1998 as a faithful reproduction. The canvas is usually printed in the USA on archival stock at 287.5 pixels per inch, with nothing enlarged to fill it. Both Mexican certifications come with every order, and both are published in full at [primosmaternos.com/authenticity](https://primosmaternos.com/authenticity) so you can read them before you decide.
 
 At the diocesan scale — for example, one canvas per parish across the @diocesename's @parishcount parishes — the pricing works out to a per-piece cost well below retail, on a single PO, with either single-address delivery to the chancery or split-shipping to each parish.
 
@@ -557,7 +1023,7 @@ The full gift guide is up:
 
 [**See the gift guide →**](https://primosmaternos.com/gifts?utm_source=gmail&utm_medium=email&utm_campaign=holiday-2026&utm_content=1)
 
-Eight SKUs, from a $57 gallery wrap to a $324 large rolled canvas, with five framed 24"×36" options in the middle at $214. The image comes from a digital archive of the Sacred Original, certified in Mexico in 1998 as a faithful reproduction, and both certifications ship with every order. You don't have to take that on trust: [we publish both certificates in full](https://primosmaternos.com/authenticity), alongside crops of the face, the stars and the weave cut from the actual print file at full size. Canvases are printed in the USA on archival stock. Free U.S. shipping, 30 days to return.
+Eight SKUs, from a $57 gallery wrap to a $324 large rolled canvas, with five framed 24"×36" options in the middle at $214. The image comes from a digital archive of the Sacred Original, certified in Mexico in 1998 as a faithful reproduction, and both certifications ship with every order. You don't have to take that on trust: [we publish both certificates in full](https://primosmaternos.com/authenticity), alongside crops of the face, the stars and the weave cut from the actual print file at full size. Canvases are usually printed in the USA on archival stock. Free U.S. shipping, 30 days to return.
 
 Thanks,
 Peace Bill
@@ -575,7 +1041,7 @@ INSERT INTO mail_templates (slug, name, segment, position, subject, preview, bod
 
 No discount code. No manufactured panic. Just a real deadline: November 20.
 
-Just this: the image comes from a digital archive of the Sacred Original, certified in Mexico in 1998 as a faithful reproduction, and [both certificates are published in full](https://primosmaternos.com/authenticity). The canvas is printed in the USA on archival stock at 287.5 pixels per inch, and it lasts. The 24"×36" framed at $214 is the piece most people give — ready to hang the moment it's unwrapped, five frame styles to match the recipient's home.
+Just this: the image comes from a digital archive of the Sacred Original, certified in Mexico in 1998 as a faithful reproduction, and [both certificates are published in full](https://primosmaternos.com/authenticity). The canvas is usually printed in the USA on archival stock at 287.5 pixels per inch, and it lasts. The 24"×36" framed at $214 is the piece most people give — ready to hang the moment it's unwrapped, five frame styles to match the recipient's home.
 
 Not sure which size? The [size guide](https://primosmaternos.com/canvas-sizes) gives the viewing distance and hanging height for each one, which is usually what settles it.
 
@@ -893,7 +1359,7 @@ Thank you for your interest in our Our Lady of Guadalupe canvas. Our website che
 - [24" × 36" black red oak frame](https://www.ebay.com/itm/184779367663)
 - [24" × 36" silver ornate frame](https://www.ebay.com/itm/184779359135)
 
-It is the same canvas we sell here: image created in Mexico from a scan of the original tilma, canvas printed in the USA, two Mexican certificates included.
+It is the same canvas we sell here: image created in Mexico from a scan of the original tilma, canvas usually printed in the USA, two Mexican certificates included.
 
 If you have any questions or concerns, feel free to reach out to me.
 

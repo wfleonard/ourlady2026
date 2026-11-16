@@ -19,7 +19,7 @@ export const ORG = {
   name: "Primos Maternos",
   legalName: "Saxon Enterprises, Inc.",
   description:
-    "Our Lady of Guadalupe canvases printed from a digital archive of the Sacred Original, certified in Mexico in 1998 as a faithful reproduction. Printed in the United States.",
+    "Our Lady of Guadalupe canvases printed from a digital archive of the Sacred Original, certified in Mexico in 1998 as a faithful reproduction. Printed to order, usually in the United States.",
   email: "wfleonard@primosmaternos.com",
   /** Bulk quotes by text or call. */
   phone: "732-673-4260",
@@ -27,6 +27,18 @@ export const ORG = {
   state: "NJ",
   country: "US",
 } as const;
+
+/**
+ * Where canvases are printed, as Bill confirmed it in November 2026. Most are
+ * printed in the USA. When US production can't fill an order within
+ * HANDLING_DAYS, a partner in India may print it from the same file and ship it
+ * straight to the buyer, with the same price, certificates and delivery window.
+ * Buyers aren't asked first, so every claim about where a canvas is printed says
+ * "usually", and /shipping-and-returns and /about carry this in full. Never
+ * write "every canvas is printed in the USA" anywhere.
+ */
+export const PRINT_ORIGIN =
+  "Most canvases are printed in the USA. When our US print partner can't fill an order within our usual handling time, a partner print shop in India may print it from the same image file and ship it directly to you. The price, the two Mexican certificates and the delivery window are the same either way.";
 
 /**
  * A page's <title>, with the brand appended only when it still fits. Bing flags

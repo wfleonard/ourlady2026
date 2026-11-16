@@ -28,7 +28,7 @@ Thank you for your interest in our Our Lady of Guadalupe canvas. Our website che
 - [24" × 36" black red oak frame](https://www.ebay.com/itm/184779367663)
 - [24" × 36" silver ornate frame](https://www.ebay.com/itm/184779359135)
 
-It is the same canvas we sell here: image created in Mexico from a scan of the original tilma, canvas printed in the USA, two Mexican certificates included.
+It is the same canvas we sell here: image created in Mexico from a scan of the original tilma, canvas usually printed in the USA, two Mexican certificates included.
 
 If you have any questions or concerns, feel free to reach out to me.
 

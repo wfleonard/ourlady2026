@@ -25,8 +25,8 @@ export type Occasion = {
 
 /** The authenticity chain in the one wording the site uses (see CLAUDE.md). */
 export const AUTHENTICITY_LINE: Record<Locale, string> = {
-  en: "Image created in Mexico from a scan of the original tilma · canvas printed in the USA · two Mexican certificates included.",
-  es: "Imagen creada en México a partir de un escaneo de la tilma original · lienzo impreso en EE. UU. · incluye dos certificados mexicanos.",
+  en: "Image created in Mexico from a scan of the original tilma · canvas usually printed in the USA · two Mexican certificates included.",
+  es: "Imagen creada en México a partir de un escaneo de la tilma original · lienzo impreso normalmente en EE. UU. · incluye dos certificados mexicanos.",
 };
 
 export function productHref(sku: string, locale: Locale): string {

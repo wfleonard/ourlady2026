@@ -66,7 +66,7 @@ const faq = [
   },
   {
     q: "Is Primos Maternos a local New Jersey business?",
-    a: "Yes. Primos Maternos is operated by Saxon Enterprises, Inc. of Tinton Falls, New Jersey. The image lineage is Mexican and the canvases are printed in the United States; the business itself is in Monmouth County.",
+    a: "Yes. Primos Maternos is operated by Saxon Enterprises, Inc. of Tinton Falls, New Jersey. The image lineage is Mexican and the canvases are usually printed in the United States; the business itself is in Monmouth County.",
   },
   {
     q: "When should a New Jersey parish order for the December 12 feast?",
@@ -144,14 +144,14 @@ export default async function NewJerseyPage() {
           <p className="mt-4">
             Saxon Enterprises, Inc., trading as Primos Maternos, operates from{" "}
             <strong>Tinton Falls in Monmouth County</strong>. Rolled canvases ship from here; framed
-            ones and the 12&quot; × 18&quot; ship directly from our US print partner. Either way, shipping
+            ones and the 12&quot; × 18&quot; ship directly from our print partner. Either way, shipping
             within New Jersey is free, as it is to the rest of the 50 states and Puerto Rico.
           </p>
           <p className="mt-4">
             Two things about this image are worth being exact about, because most sellers are
             not. The image lineage is Mexican: it descends from a digital archive of the Sacred
             Original that Cardinal Norberto Rivera Carrera certified in 1998 as a faithful
-            reproduction. The canvas itself is printed in the United States. Both Mexican
+            reproduction. The canvas itself is usually printed in the United States. Both Mexican
             certifications travel with every order, and{" "}
             <Link href="/authenticity" className="text-[var(--accent)] underline">
               both are published in full

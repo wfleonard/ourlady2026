@@ -13,7 +13,7 @@ export const metadata = {
   alternates: { canonical: "/parroquias", languages: { en: "/parishes", es: "/parroquias" } },
   title: "Para su parroquia — Lienzo de Nuestra Señora de Guadalupe",
   description:
-    "Reproducción en lienzo enrollado de 24\" × 36\" de la tilma de San Juan Diego, impresa a partir del archivo digital del Sagrado Original certificado en México en 1998 como reproducción fiel; el lienzo se imprime en EE. UU. Incluye dos certificaciones mexicanas. $114 con envío gratis en EE. UU.",
+    "Reproducción en lienzo enrollado de 24\" × 36\" de la tilma de San Juan Diego, impresa a partir del archivo digital del Sagrado Original certificado en México en 1998 como reproducción fiel; el lienzo se imprime normalmente en EE. UU. Incluye dos certificaciones mexicanas. $114 con envío gratis en EE. UU.",
   openGraph: { locale: "es_US" },
 };
 
@@ -41,8 +41,8 @@ export default function ParroquiasPage() {
               Una reproducción en lienzo enrollado de 24" × 36" de la tilma de
               San Juan Diego, impresa a partir de un archivo digital del Sagrado
               Original creado en México y certificado en 1998 por el Arzobispo
-              Primado de México como reproducción fiel. El lienzo se imprime en
-              EE. UU. Cada lienzo incluye dos certificaciones mexicanas.
+              Primado de México como reproducción fiel. El lienzo se imprime normalmente
+              en EE. UU. Cada lienzo incluye dos certificaciones mexicanas.
             </p>
             <div className="mt-6 flex items-baseline gap-4">
               <span className="text-4xl font-bold text-[var(--accent)]">
@@ -189,7 +189,7 @@ export default function ParroquiasPage() {
           <li className="flex gap-3">
             <span className="text-[var(--gold)] font-bold">·</span>
             <span>
-              Impreso en lienzo de archivo en <strong>EE. UU.</strong> a partir
+              Impreso en lienzo de archivo, normalmente en <strong>EE. UU.</strong>, a partir
               del archivo digital del Sagrado Original creado en México y
               certificado en 1998 como reproducción fiel
             </span>

@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { JsonLd } from "@/components/JsonLd";
-import { HANDLING_DAYS, ORG, SITE_URL, absoluteUrl } from "@/lib/site";
+import { HANDLING_DAYS, ORG, PRINT_ORIGIN, SITE_URL, absoluteUrl } from "@/lib/site";
 
 /**
  * Who the business is, who prints and who ships. Buyers ask assistants how to
@@ -8,14 +8,15 @@ import { HANDLING_DAYS, ORG, SITE_URL, absoluteUrl } from "@/lib/site";
  * both and says plainly how each point applies here.
  *
  * Fulfillment, as Bill confirmed it in November 2026: a US print partner prints
- * every canvas and ships the framed ones and the 12x18 direct to the buyer; rolled canvases
- * come to Tinton Falls and ship from us. Ownership since 2005 is from
+ * the canvases and ships the framed ones and the 12x18 direct to the buyer; rolled canvases
+ * come to Tinton Falls and ship from us. When the US partner can't meet the handling
+ * window, a partner in India prints and ships the order (PRINT_ORIGIN in site.ts). Ownership since 2005 is from
  * docs/primos-maternos-image-fidelity.md.
  */
 export const metadata = {
   title: "About Primos Maternos — a small New Jersey shop",
   description:
-    "Primos Maternos is Saxon Enterprises, Inc. of Tinton Falls, New Jersey. We sell one image, Our Lady of Guadalupe, printed on canvas in the USA. Who prints and ships each order, and what to look for in any religious art seller.",
+    "Primos Maternos is Saxon Enterprises, Inc. of Tinton Falls, New Jersey. We sell one image, Our Lady of Guadalupe, usually printed on canvas in the USA. Who prints and ships each order, and what to look for in any religious art seller.",
   alternates: { canonical: "/about" },
 };
 
@@ -26,7 +27,7 @@ const faq = [
   },
   {
     q: "What are the signs that a religious art website is a dropshipper?",
-    a: "No business name or address, a catalog of thousands of unrelated items, product photos that appear on other sites too, handling times of weeks with shipping from overseas, and no answer when you ask who made the piece. Dropshipping is not wrong in itself, but you should be told. Here is ours: every canvas is printed in the United States by our print partner, framed canvases and the 12 by 18 inch canvas ship directly from that partner to you, and rolled canvases come to us in Tinton Falls and we ship them ourselves.",
+    a: "No business name or address, a catalog of thousands of unrelated items, product photos that appear on other sites too, handling times of weeks, and no answer when you ask who made the piece. Dropshipping is not wrong in itself, but you should be told. Here is ours: canvases are usually printed in the United States by our print partner, framed canvases and the 12 by 18 inch canvas ship directly from that partner to you, and rolled canvases come to us in Tinton Falls and we ship them ourselves. When our US partner cannot fill an order in time, a partner print shop in India may print it from the same file and ship it to you directly.",
   },
   {
     q: "Should I buy Catholic art from a small shop or a big religious goods catalog?",
@@ -107,7 +108,7 @@ export default function AboutPage() {
             three sizes: 12&quot; × 18&quot; ready to hang ($57), 24&quot; × 36&quot; unframed ($114)
             or framed in five frames ($214), and 36&quot; × 54&quot; unframed ($324). Selling one
             image means we can document it: the image was created in Mexico from a scan of the
-            original tilma, the canvas is printed in the USA, and two Mexican certificates are
+            original tilma, the canvas is usually printed in the USA, and two Mexican certificates are
             included. The{" "}
             <Link href="/authenticity" className="text-[var(--accent)] underline">
               authenticity page
@@ -120,9 +121,12 @@ export default function AboutPage() {
           <h2 className="text-2xl md:text-3xl font-bold">Who prints and ships your canvas</h2>
           <ul className="mt-5 space-y-3 list-disc list-inside">
             <li>
-              <strong>Printing:</strong> every canvas is printed in the United States by our print
-              partner, as a giclée print in pigment inks on archival canvas with a UV-protective
+              <strong>Printing:</strong> canvases are printed by our print partner in the United
+              States, as a giclée print in pigment inks on archival canvas with a UV-protective
               coating.
+            </li>
+            <li>
+              <strong>When we need more capacity:</strong> {PRINT_ORIGIN}
             </li>
             <li>
               <strong>Rolled canvases</strong> (24&quot; × 36&quot; and 36&quot; × 54&quot;) come to

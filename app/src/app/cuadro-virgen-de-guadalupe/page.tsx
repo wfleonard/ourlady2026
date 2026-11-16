@@ -17,7 +17,7 @@ export const dynamic = "force-dynamic";
 export const metadata = {
   title: "Cuadro de la Virgen de Guadalupe en lienzo — desde $57, envío gratis",
   description:
-    "Cuadros de la Virgen de Guadalupe en lienzo, con marco o sin marco, de $57 a $324 en tres tamaños. Impresos en EE. UU. a partir de un archivo digital de la tilma certificado en México en 1998. Envío gratis a los 50 estados y Puerto Rico.",
+    "Cuadros de la Virgen de Guadalupe en lienzo, con marco o sin marco, de $57 a $324 en tres tamaños. Impresos normalmente en EE. UU. a partir de un archivo digital de la tilma certificado en México en 1998. Envío gratis a los 50 estados y Puerto Rico.",
   alternates: {
     canonical: ES_BASE,
     languages: { en: "/our-lady-of-guadalupe-prints", es: ES_BASE },
@@ -128,7 +128,7 @@ export default async function CuadrosPage() {
             Vendemos una sola imagen, la Virgen de Guadalupe, como cuadro en lienzo en tres
             tamaños: sin marco desde <strong>$114</strong>, con marco y listo para colgar a{" "}
             <strong>$214</strong>, y un cuadro pequeño de 12&quot; × 18&quot; listo para colgar a{" "}
-            <strong>$57</strong>. Todos se imprimen en EE. UU. a partir de un archivo digital de la
+            <strong>$57</strong>. Todos se imprimen normalmente en EE. UU. a partir de un archivo digital de la
             tilma certificado en México en 1998, se envían gratis a los 50 estados y Puerto Rico, e
             incluyen las dos certificaciones mexicanas.
           </p>

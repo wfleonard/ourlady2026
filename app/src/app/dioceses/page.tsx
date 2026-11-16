@@ -29,7 +29,7 @@ export default function DiocesesPage() {
             <strong>December 12, 1998</strong> as a faithful reproduction.
             The image, known as the <strong>Virgen Peregrina</strong>, was
             blessed by <strong>Pope John Paul II on January 25, 1999</strong>.
-            The canvas is printed in the USA on archival stock. Two
+            The canvas is usually printed in the USA on archival stock. Two
             Mexican certifications are included with every canvas.
           </p>
           <p className="mt-4 text-lg text-stone-700 leading-relaxed max-w-3xl">
