@@ -3,7 +3,8 @@
 // recrawl them without waiting. Google doesn't use IndexNow; request indexing
 // there in Search Console.
 //
-// Run it after pm-update, once the changes are live:
+// pm-update runs it with --all after each deploy that changes the site. By hand,
+// once the changes are live:
 //
 //   node scripts/indexnow.mjs /about /shipping-and-returns   paths or full URLs
 //   node scripts/indexnow.mjs --all                          every URL in the live sitemap

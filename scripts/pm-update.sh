@@ -18,6 +18,8 @@ cd /opt/primos-store
 # pulling, re-run the fresh copy; the flag stops it from pulling again.
 if [ -z "${PM_UPDATE_PULLED:-}" ]; then
   echo "▶ Pulling latest from git..."
+  # Remembered so the IndexNow step can tell whether the site changed.
+  export PM_UPDATE_FROM="$(git rev-parse HEAD)"
   git pull origin main
   PM_UPDATE_PULLED=1 exec /opt/primos-store/scripts/pm-update.sh "$@"
 fi
@@ -51,5 +53,22 @@ echo "▶ Adding any new mailer templates (never overwrites ones edited in /admi
 docker compose exec -T postgres psql -v ON_ERROR_STOP=1 -q -U primos -d primos_store < db/mailer-seed.sql
 docker compose exec -T postgres psql -U primos -d primos_store -tAc \
   "SELECT count(*) || ' mailer templates' FROM mail_templates;"
+
+echo "▶ Telling IndexNow (Bing and others) what changed..."
+# Only when this pull changed the site itself, and never fatal: a deploy
+# that worked shouldn't report failure because a search engine API didn't.
+# The host has no Node, so the script runs in the node image the app build
+# already pulled. It checks every URL returns 200, so wait for the app first.
+if [ -n "${PM_UPDATE_FROM:-}" ] && git diff --quiet "$PM_UPDATE_FROM" HEAD -- app db; then
+  echo "  no site changes in this pull; skipped"
+else
+  for i in {1..60}; do
+    curl -fsS -o /dev/null https://primosmaternos.com/ 2>/dev/null && break
+    sleep 2
+  done
+  docker run --rm -v /opt/primos-store:/repo:ro -w /repo node:20-alpine \
+    node scripts/indexnow.mjs --all \
+    || echo "⚠ IndexNow submission failed; run it again later: node scripts/indexnow.mjs --all" >&2
+fi
 
 echo "✓ Updated, restarted, catalog synced"
