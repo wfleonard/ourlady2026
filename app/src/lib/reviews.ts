@@ -67,15 +67,24 @@ export const reviews: Review[] = [
     sku: "olg-24x36-rolled",
     productLabel: '24"×36" Rolled Canvas',
     received: "October 2026",
-    updated: "2026-10-14",
+    updated: "2026-12-04",
     paragraphs: [
       "The tilma is beautiful. It’s exactly what I was looking for. I am having it framed and it will be ready in November. I will email again with photos. Thank you for making this available to the world. Many blessings to you.",
+      // Her follow-up in December, with the photo she promised.
+      "I’ve attached a photo of the Tilma hanging in the front living room of my house. Our Lady is so beautiful and I’m so grateful to be able to have Her. Thank you so much for making this possible.",
     ],
-    // Photos of the framed canvas are promised for November.
-    photos: [],
+    photos: [
+      {
+        src: "/reviews/lynn-living-room.jpg",
+        focus: "50% 25%",
+        alt: "The 24 by 36 inch Our Lady of Guadalupe canvas, framed locally in an ornate gold frame, hanging above a white sofa in a bright living room with tall windows",
+      },
+    ],
+    // New quotes go at the end: shared card links pick a quote by index (?q=).
     pullQuotes: [
       "The tilma is beautiful. It’s exactly what I was looking for.",
       "Thank you for making this available to the world.",
+      "Our Lady is so beautiful and I’m so grateful to be able to have Her.",
     ],
   },
 ];
