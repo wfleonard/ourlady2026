@@ -42,6 +42,34 @@ CREATE TABLE IF NOT EXISTS order_items (
     unit_price_cents INTEGER NOT NULL
 );
 
+-- ─── Order management (/admin/orders) ────────────────────────
+-- Orders from eBay are entered or imported there, so they have no Stripe
+-- session. These are ALTERs because this file is re-run on every deploy against
+-- tables that already exist.
+ALTER TABLE orders ALTER COLUMN stripe_session_id DROP NOT NULL;
+ALTER TABLE orders ADD COLUMN IF NOT EXISTS source VARCHAR(10) NOT NULL DEFAULT 'pm';    -- 'pm' | 'ebay'
+ALTER TABLE orders ADD COLUMN IF NOT EXISTS external_id TEXT;                            -- eBay order number
+ALTER TABLE orders ADD COLUMN IF NOT EXISTS status VARCHAR(12) NOT NULL DEFAULT 'new';   -- keys of STATUSES in lib/orders.ts
+ALTER TABLE orders ADD COLUMN IF NOT EXISTS fulfiller VARCHAR(10);                       -- keys of FULFILLERS; NULL = default for the items
+ALTER TABLE orders ADD COLUMN IF NOT EXISTS ship_by DATE;                                -- NULL = order date + HANDLING_DAYS.max business days
+ALTER TABLE orders ADD COLUMN IF NOT EXISTS delivered_at TIMESTAMP;
+ALTER TABLE orders ADD COLUMN IF NOT EXISTS print_cost_cents INTEGER;                    -- costs: NULL = not entered, 0 = none
+ALTER TABLE orders ADD COLUMN IF NOT EXISTS shipping_cost_cents INTEGER;
+ALTER TABLE orders ADD COLUMN IF NOT EXISTS fee_cents INTEGER;
+ALTER TABLE orders ADD COLUMN IF NOT EXISTS notes TEXT;
+CREATE UNIQUE INDEX IF NOT EXISTS idx_orders_external ON orders(source, external_id);
+
+-- One row per package; an order can ship in several.
+CREATE TABLE IF NOT EXISTS shipments (
+    id              SERIAL PRIMARY KEY,
+    order_id        INTEGER NOT NULL REFERENCES orders(id) ON DELETE CASCADE,
+    carrier         VARCHAR(20) NOT NULL,          -- key of CARRIERS in lib/outreach.ts
+    tracking        TEXT NOT NULL,
+    shipped_on      DATE NOT NULL,
+    created_at      TIMESTAMP DEFAULT NOW(),
+    UNIQUE (order_id, tracking)
+);
+
 -- Raw Stripe webhook events for replay/debugging
 CREATE TABLE IF NOT EXISTS stripe_events (
     id              VARCHAR(255) PRIMARY KEY,

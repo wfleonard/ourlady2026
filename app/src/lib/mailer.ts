@@ -66,7 +66,7 @@ export async function sendOrderAlert(order: OrderAlert): Promise<void> {
     ...(order.shipping.length ? order.shipping.map((l) => `  ${l}`) : ["  (no shipping address)"]),
     "",
     ...(stripeLink ? [`Stripe: ${stripeLink}`] : []),
-    `Store: ${SITE_URL}`,
+    `Manage: ${SITE_URL}/admin/orders/${order.orderId}`,
   ];
 
   await transport.sendMail({

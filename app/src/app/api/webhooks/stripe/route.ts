@@ -5,6 +5,7 @@ import { pool } from "@/lib/db";
 import { sendOrderAlert, type OrderAlert } from "@/lib/mailer";
 import { notifySaxonAdmin } from "@/lib/saxonAdmin";
 import { addBuyer } from "@/lib/outreach";
+import { shippingOf } from "@/lib/orders";
 
 export const runtime = "nodejs";
 
@@ -43,19 +44,7 @@ export async function POST(req: NextRequest) {
     });
 
     const lineItems = fullSession.line_items?.data ?? [];
-    const shipping = (fullSession as unknown as {
-      shipping_details?: {
-        name?: string;
-        address?: {
-          line1?: string;
-          line2?: string;
-          city?: string;
-          state?: string;
-          postal_code?: string;
-          country?: string;
-        };
-      };
-    }).shipping_details;
+    const shipping = shippingOf(fullSession);
 
     let alert: OrderAlert | null = null;
     const client = await pool.connect();

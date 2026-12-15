@@ -137,6 +137,26 @@ included.*
    `ORDER_NOTIFY_TO` via the Workspace SMTP relay (IP-allowlisted). Skipped if
    `SMTP_HOST` is unset; a mail failure never fails the webhook.
 
+## Order manager (`/admin/orders`)
+PM and eBay orders in one list, with tracking, costs, and who ships each.
+Same sign-in as the mailer; every page and action calls `requireAdmin()`.
+
+- Both sources share `orders` (`source` = `pm` | `ebay`); packages are in
+  `shipments`. Statuses, fulfillers, and defaults live in `lib/orders.ts`. The
+  added columns are idempotent `ALTER`s in `db/init.sql`, applied by the reseed.
+- eBay orders are typed in or imported from Seller Hub's orders report
+  (`lib/ebayCsv.ts`). They're keyed by eBay order number and re-imports skip existing ones.
+  eBay buyers never go on the mailer list; eBay sends their shipping notices.
+- Default carrier: USPS for a 24x36 rolled sold on PM, FedEx for everything else.
+  Ship-by defaults to order date + `HANDLING_DAYS.max` weekdays.
+- Tracking belongs to the order. "Write email" copies it to the buyer's contact
+  (`@carrier`, `@tracking`) and opens the `shipped-1` template, so a repeat
+  buyer's contact only ever holds the latest package.
+- Costs: NULL means not entered, 0 means none. Profit needs all three.
+- The ship-to address comes from `collected_information.shipping_details`
+  (`shippingOf()`). Stripe moved it in API 2025-03-31, and the webhook saved
+  blank addresses until December 2026. The Orders page refills those from Stripe.
+
 ## Outreach mailer (`/admin/mailer`)
 One-at-a-time sends of the prewritten campaign emails, not bulk. Sign in
 at `/admin/login` with `ADMIN_PASSWORD` from `.env` (12+ chars; blank

@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { signOutAction } from "./actions";
 
-export function MailerNav({ active }: { active: "contacts" | "add" | "templates" | "import" | "reviews" }) {
+export function MailerNav({ active }: { active: "orders" | "contacts" | "add" | "templates" | "import" | "reviews" }) {
   const tab = (key: typeof active, href: string, label: string) => (
     <Link
       href={href}
@@ -17,7 +17,8 @@ export function MailerNav({ active }: { active: "contacts" | "add" | "templates"
   return (
     <div className="flex flex-wrap items-center justify-between gap-3 mb-6">
       <div className="flex items-center gap-2 text-sm">
-        <span className="font-semibold text-lg mr-3">Mailer</span>
+        <span className="font-semibold text-lg mr-3">Admin</span>
+        {tab("orders", "/admin/orders", "Orders")}
         {tab("contacts", "/admin/mailer", "Contacts")}
         {tab("add", "/admin/mailer/add", "+ Add contact")}
         {tab("templates", "/admin/mailer/templates", "Templates")}
