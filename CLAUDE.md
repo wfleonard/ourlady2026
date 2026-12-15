@@ -202,8 +202,12 @@ keeps /admin locked). Every page and server action calls `requireAdmin()`.
 ## Known gotchas
 - The webhook route is `runtime = "nodejs"` because it needs
   `req.text()` for signature verification — do NOT switch to edge.
-- No tax collection on launch (per Bill). Free US shipping baked into
-  price.
+- Sales tax: `COLLECT_NJ_TAX` in `site.ts` turns on NJ tax through Stripe Tax and
+  switches the site's tax wording with it. Stripe charges only states with a
+  registration in its dashboard; NJ is the only one. If Stripe Tax errors,
+  checkout retries without tax and logs it. `orders.tax_cents` is part of
+  `amount_total_cents` and is kept out of sales and profit.
+- Free US shipping is baked into the price.
 - The 5–10 business day handling window in `HANDLING_DAYS` is the
   merchant reality (small-op fulfillment), not a target — it feeds
   the schema honestly.

@@ -32,6 +32,8 @@ export type OrderAlert = {
   customerName: string | null;
   customerEmail: string | null;
   amountTotalCents: number;
+  /** Sales tax included in the total. */
+  taxCents: number;
   items: { name: string; quantity: number; unitPriceCents: number }[];
   shipping: string[];
   paymentIntent: string | null;
@@ -61,6 +63,7 @@ export async function sendOrderAlert(order: OrderAlert): Promise<void> {
     ...order.items.map(
       (i) => `  ${i.quantity} × ${i.name} @ ${formatPrice(i.unitPriceCents)}`
     ),
+    ...(order.taxCents ? [`  Sales tax: ${formatPrice(order.taxCents)}`] : []),
     "",
     "Ship to:",
     ...(order.shipping.length ? order.shipping.map((l) => `  ${l}`) : ["  (no shipping address)"]),

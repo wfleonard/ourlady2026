@@ -1,7 +1,9 @@
 import { NextRequest, NextResponse } from "next/server";
+import type Stripe from "stripe";
 import { stripe } from "@/lib/stripe";
 import { getProduct } from "@/lib/db";
 import { CATALOG_ES } from "@/lib/catalogEs";
+import { COLLECT_NJ_TAX } from "@/lib/site";
 
 export async function POST(req: NextRequest) {
   try {
@@ -30,7 +32,7 @@ export async function POST(req: NextRequest) {
     const es = spanish ? CATALOG_ES[product.sku] : undefined;
     const lang = spanish ? "&lang=es" : "";
 
-    const session = await stripe.checkout.sessions.create({
+    const params: Stripe.Checkout.SessionCreateParams = {
       mode: "payment",
       // The Spanish pages ask for Stripe's Spanish checkout; otherwise Stripe
       // follows the buyer's browser language.
@@ -42,6 +44,7 @@ export async function POST(req: NextRequest) {
           price_data: {
             currency: "usd",
             unit_amount: product.price_cents,
+            tax_behavior: "exclusive", // tax is added to the listed price
             product_data: {
               name: es?.name ?? product.name,
               description: es?.label ?? `${product.size}" — ${product.variant.replace(/-/g, " ")}`,
@@ -56,7 +59,21 @@ export async function POST(req: NextRequest) {
       metadata: { sku: product.sku, ...(spanish ? { locale: "es" } : {}) },
       success_url: `${origin}/checkout/success?session_id={CHECKOUT_SESSION_ID}${lang}`,
       cancel_url: `${origin}/checkout/cancel?sku=${encodeURIComponent(product.sku)}${lang}`,
-    });
+    };
+
+    let session: Stripe.Checkout.Session;
+    if (COLLECT_NJ_TAX) {
+      try {
+        session = await stripe.checkout.sessions.create({ ...params, automatic_tax: { enabled: true } });
+      } catch (err) {
+        // A problem with the Stripe Tax settings shouldn't stop the sale. If Stripe
+        // is down altogether, the second try fails too and the buyer sees an error.
+        console.error("Checkout with sales tax failed; retrying WITHOUT tax", err);
+        session = await stripe.checkout.sessions.create(params);
+      }
+    } else {
+      session = await stripe.checkout.sessions.create(params);
+    }
 
     return NextResponse.json({ url: session.url });
   } catch (err) {

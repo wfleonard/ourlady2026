@@ -55,8 +55,8 @@ export async function POST(req: NextRequest) {
             stripe_session_id, stripe_payment_intent, customer_email, customer_name,
             amount_total_cents, currency, payment_status,
             shipping_name, shipping_line1, shipping_line2, shipping_city,
-            shipping_state, shipping_postal_code, shipping_country
-         ) VALUES ($1,$2,$3,$4,$5,$6,$7,$8,$9,$10,$11,$12,$13,$14)
+            shipping_state, shipping_postal_code, shipping_country, tax_cents
+         ) VALUES ($1,$2,$3,$4,$5,$6,$7,$8,$9,$10,$11,$12,$13,$14,$15)
          ON CONFLICT (stripe_session_id) DO UPDATE SET payment_status = EXCLUDED.payment_status
          RETURNING id, (xmax = 0) AS inserted`,
         [
@@ -76,6 +76,7 @@ export async function POST(req: NextRequest) {
           shipping?.address?.state ?? null,
           shipping?.address?.postal_code ?? null,
           shipping?.address?.country ?? null,
+          fullSession.total_details?.amount_tax ?? 0,
         ]
       );
       const { id: orderId, inserted } = rows[0];
@@ -106,6 +107,7 @@ export async function POST(req: NextRequest) {
           customerName: fullSession.customer_details?.name ?? null,
           customerEmail: fullSession.customer_details?.email ?? null,
           amountTotalCents: fullSession.amount_total ?? 0,
+          taxCents: fullSession.total_details?.amount_tax ?? 0,
           items: lineItems.map((i) => ({
             name: i.description ?? "Item",
             quantity: i.quantity ?? 1,

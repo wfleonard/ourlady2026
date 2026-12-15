@@ -3,7 +3,7 @@ import { requireAdmin } from "@/lib/adminAuth";
 import { formatPrice } from "@/lib/db";
 import {
   SOURCES, STATUSES, VIEWS, carrierName, countByStatus, countMissingAddresses, fmtDay, isoDay,
-  listOrders, salesSummary, trackingUrl, type Status, type View,
+  listOrders, njTaxByQuarter, salesSummary, trackingUrl, type Status, type View,
 } from "@/lib/orders";
 import { Flash, MailerNav, button, buttonGhost, input } from "../mailer/ui";
 import { bulkStatus, refillAddressesAction } from "./actions";
@@ -19,8 +19,8 @@ export default async function OrdersPage({
   const source = sp.source && Object.hasOwn(SOURCES, sp.source) ? sp.source : "";
   // A search looks everywhere unless a tab was picked too.
   const view = (sp.view && Object.hasOwn(VIEWS, sp.view) ? sp.view : q ? "all" : "open") as View;
-  const [orders, counts, missing, sales] = await Promise.all([
-    listOrders(view, q, source), countByStatus(), countMissingAddresses(), salesSummary(),
+  const [orders, counts, missing, sales, njTax] = await Promise.all([
+    listOrders(view, q, source), countByStatus(), countMissingAddresses(), salesSummary(), njTaxByQuarter(),
   ]);
   const count = (v: View) => VIEWS[v].statuses.reduce((n, s) => n + (counts[s as Status] ?? 0), 0);
 
@@ -150,7 +150,7 @@ export default async function OrdersPage({
         <section className="mt-12 max-w-2xl">
           <h2 className="font-semibold mb-1">Sales and profit</h2>
           <p className="text-xs text-stone-500 mb-2">
-            Leaves out canceled and test orders. Profit counts only orders with all three costs entered.
+            Before sales tax. Leaves out canceled and test orders. Profit counts only orders with all three costs entered.
           </p>
           <div className="overflow-x-auto border border-stone-200 rounded">
             <table className="w-full text-sm">
@@ -168,6 +168,33 @@ export default async function OrdersPage({
                     <td className="px-3 py-2">{formatPrice(s.sales)}</td>
                     <td className="px-3 py-2">{s.costed ? formatPrice(s.profit) : "—"}</td>
                     <td className="px-3 py-2">{s.costed} of {s.orders}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </section>
+      )}
+
+      {njTax.length > 0 && (
+        <section className="mt-8 max-w-2xl">
+          <h2 className="font-semibold mb-1">New Jersey sales tax</h2>
+          <p className="text-xs text-stone-500 mb-2">
+            PM orders shipped to New Jersey, by order date. eBay pays the tax on its own orders. Canceled orders are
+            left out; a partial refund isn’t, so check those in Stripe.
+          </p>
+          <div className="overflow-x-auto border border-stone-200 rounded">
+            <table className="w-full text-sm">
+              <thead className="bg-stone-50 text-left text-xs uppercase text-stone-500">
+                <tr>{["Quarter", "Orders", "Sales", "Tax collected"].map((h) => <th key={h} className="px-3 py-2">{h}</th>)}</tr>
+              </thead>
+              <tbody>
+                {njTax.map((t) => (
+                  <tr key={t.quarter} className="border-t border-stone-100">
+                    <td className="px-3 py-2">{t.quarter}</td>
+                    <td className="px-3 py-2">{t.orders}</td>
+                    <td className="px-3 py-2">{formatPrice(t.sales)}</td>
+                    <td className="px-3 py-2">{formatPrice(t.tax)}</td>
                   </tr>
                 ))}
               </tbody>

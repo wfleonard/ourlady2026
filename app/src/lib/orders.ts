@@ -65,7 +65,9 @@ export type Order = Address & Costs & {
   stripe_payment_intent: string | null;
   customer_email: string | null;
   customer_name: string | null;
+  /** What the buyer paid, sales tax included. */
   amount_total_cents: number;
+  tax_cents: number;
   payment_status: string;
   status: Status;
   notes: string | null;
@@ -116,10 +118,10 @@ export const defaultCarrier = (o: Pick<Order, "source" | "items">): string =>
 export const trackingUrl = (s: { carrier: string; tracking: string }) => CARRIERS[s.carrier]?.url(s.tracking);
 export const carrierName = (key: string) => CARRIERS[key]?.name ?? key;
 
-/** Null until all three costs are entered, so a half-filled order doesn't look profitable. */
-export function profit(o: Costs & { amount_total_cents: number }): number | null {
+/** Leaves out sales tax, which is owed to the state. Null until all three costs are entered, so a half-filled order doesn't look profitable. */
+export function profit(o: Costs & { amount_total_cents: number; tax_cents: number }): number | null {
   if (o.print_cost_cents === null || o.shipping_cost_cents === null || o.fee_cents === null) return null;
-  return o.amount_total_cents - o.print_cost_cents - o.shipping_cost_cents - o.fee_cents;
+  return o.amount_total_cents - o.tax_cents - o.print_cost_cents - o.shipping_cost_cents - o.fee_cents;
 }
 
 // ─── Reading ─────────────────────────────────────────────────
@@ -128,7 +130,7 @@ const IS_TEST = `coalesce(o.stripe_session_id LIKE 'cs_test_%', FALSE)`;
 
 const SELECT_ORDER = `
   SELECT o.id, o.source, o.external_id, o.stripe_payment_intent, o.customer_email, o.customer_name,
-         o.amount_total_cents, o.payment_status, o.status, o.fulfiller, o.notes,
+         o.amount_total_cents, o.tax_cents, o.payment_status, o.status, o.fulfiller, o.notes,
          o.shipping_name, o.shipping_line1, o.shipping_line2, o.shipping_city, o.shipping_state,
          o.shipping_postal_code, o.shipping_country,
          o.print_cost_cents, o.shipping_cost_cents, o.fee_cents,
@@ -198,6 +200,7 @@ export type SalesRow = {
   year: number;
   source: Source;
   orders: number;
+  /** Before sales tax. */
   sales: number;
   /** Orders with all three costs entered, and the profit on those alone. */
   costed: number;
@@ -208,12 +211,30 @@ export async function salesSummary(): Promise<SalesRow[]> {
   const costed = `print_cost_cents IS NOT NULL AND shipping_cost_cents IS NOT NULL AND fee_cents IS NOT NULL`;
   const { rows } = await pool.query<SalesRow>(
     `SELECT extract(year FROM created_at)::int AS year, source, count(*)::int AS orders,
-            sum(amount_total_cents)::int AS sales,
+            sum(amount_total_cents - tax_cents)::int AS sales,
             count(*) FILTER (WHERE ${costed})::int AS costed,
-            coalesce(sum(amount_total_cents - print_cost_cents - shipping_cost_cents - fee_cents)
+            coalesce(sum(amount_total_cents - tax_cents - print_cost_cents - shipping_cost_cents - fee_cents)
                      FILTER (WHERE ${costed}), 0)::int AS profit
        FROM orders o WHERE status <> 'canceled' AND NOT ${IS_TEST}
       GROUP BY 1, 2 ORDER BY 1 DESC, 2 DESC`
+  );
+  return rows;
+}
+
+export type NjTaxRow = { quarter: string; orders: number; sales: number; tax: number };
+
+/**
+ * Store orders shipped to New Jersey by calendar quarter, for the quarterly sales
+ * tax return. eBay is left out because it pays the tax on its own orders.
+ */
+export async function njTaxByQuarter(): Promise<NjTaxRow[]> {
+  const { rows } = await pool.query<NjTaxRow>(
+    `SELECT to_char(created_at AT TIME ZONE 'UTC' AT TIME ZONE '${ET}', 'YYYY "Q"Q') AS quarter,
+            count(*)::int AS orders, sum(amount_total_cents - tax_cents)::int AS sales, sum(tax_cents)::int AS tax
+       FROM orders o
+      WHERE source = 'pm' AND status <> 'canceled' AND NOT ${IS_TEST}
+        AND (upper(shipping_state) IN ('NJ', 'NEW JERSEY') OR tax_cents > 0)
+      GROUP BY 1 ORDER BY 1 DESC`
   );
   return rows;
 }

@@ -57,6 +57,7 @@ ALTER TABLE orders ADD COLUMN IF NOT EXISTS print_cost_cents INTEGER;           
 ALTER TABLE orders ADD COLUMN IF NOT EXISTS shipping_cost_cents INTEGER;
 ALTER TABLE orders ADD COLUMN IF NOT EXISTS fee_cents INTEGER;
 ALTER TABLE orders ADD COLUMN IF NOT EXISTS notes TEXT;
+ALTER TABLE orders ADD COLUMN IF NOT EXISTS tax_cents INTEGER NOT NULL DEFAULT 0;        -- sales tax we collected, included in amount_total_cents
 CREATE UNIQUE INDEX IF NOT EXISTS idx_orders_external ON orders(source, external_id);
 
 -- One row per package; an order can ship in several.

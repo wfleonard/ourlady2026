@@ -102,6 +102,17 @@ export const RETURN_POLICY = {
   merchantReturnLink: `${SITE_URL}/shipping-and-returns`,
 } as const;
 
+/**
+ * Whether checkout charges New Jersey sales tax. It drives the checkout and
+ * every sentence about sales tax on the site, so they change together.
+ *
+ * Stripe Tax works out the amount, and charges only where a registration has
+ * been added in the Stripe dashboard (Tax > Locations). Add New Jersey there, and the
+ * head office address, before setting this to true. Never add a state the business
+ * isn't registered in.
+ */
+export const COLLECT_NJ_TAX: boolean = false;
+
 /** Business days between an order and it leaving for the carrier. */
 export const HANDLING_DAYS = { min: 5, max: 10 } as const;
 

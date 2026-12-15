@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { JsonLd } from "@/components/JsonLd";
-import { ORG, PRINT_ORIGIN, SITE_URL, RETURN_POLICY, ORDER_BY, orderByDate, type OrderByKey } from "@/lib/site";
+import { COLLECT_NJ_TAX, ORG, PRINT_ORIGIN, SITE_URL, RETURN_POLICY, ORDER_BY, orderByDate, type OrderByKey } from "@/lib/site";
 
 export const metadata = {
   title: "Shipping and Returns — Primos Maternos",
@@ -20,6 +20,12 @@ const faq = [
     q: "How much does shipping cost for a large canvas?",
     a: "Nothing. Shipping is free to all 50 United States and Puerto Rico at every size, including the 36 by 54 inch canvas, framed or rolled. There is no minimum order and no oversize surcharge.",
   },
+  ...(COLLECT_NJ_TAX
+    ? [{
+        q: "Do you charge sales tax?",
+        a: "Only on orders shipped to New Jersey, where our business is. The tax is shown at checkout before you pay. Orders shipped to other states have none added.",
+      }]
+    : []),
   {
     q: "What is the last day to order for Christmas delivery?",
     a: `${christmas}. That allows up to ten business days before the order ships plus ground transit, so it arrives before December 25. For Three Kings Day on January 6, order by ${threeKings}.`,

@@ -79,6 +79,7 @@ export default async function OrderPage({
                 </li>
               ))}
             </ul>
+            {order.tax_cents > 0 && <p className="text-sm mt-2">Sales tax {formatPrice(order.tax_cents)}</p>}
             <p className="text-sm font-medium mt-2">Total {formatPrice(order.amount_total_cents)}</p>
             {order.stripe_payment_intent && (
               <a

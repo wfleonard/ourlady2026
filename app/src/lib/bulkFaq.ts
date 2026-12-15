@@ -1,4 +1,4 @@
-import { BULK_ORDERS as B, HANDLING_DAYS, ORG } from "@/lib/site";
+import { BULK_ORDERS as B, COLLECT_NJ_TAX, HANDLING_DAYS, ORG } from "@/lib/site";
 import { esProductPath } from "@/lib/catalogEs";
 
 /**
@@ -45,7 +45,9 @@ function faqEn(audience: Audience): QA[] {
     },
     {
       q: "How do we submit a tax-exempt certificate?",
-      a: `You do not need to. Primos Maternos does not charge sales tax on any order, so the price on the quote or at checkout is the total. If your office requires a certificate on file anyway, email it to ${ORG.email} with your purchase order and we keep it with your account.`,
+      a: COLLECT_NJ_TAX
+        ? `Email it to ${ORG.email} before you order, and we invoice you without tax. Sales tax applies only to orders shipped to New Jersey, where exempt organizations use Form ST-5. Online checkout cannot apply an exemption, so please order by quote. Orders shipped to other states have no sales tax added.`
+        : `You do not need to. Primos Maternos does not charge sales tax on any order, so the price on the quote or at checkout is the total. If your office requires a certificate on file anyway, email it to ${ORG.email} with your purchase order and we keep it with your account.`,
     },
     {
       q: "Can one order ship to several addresses?",
@@ -70,7 +72,9 @@ function faqEs(): QA[] {
     },
     {
       q: "¿Cómo enviamos un certificado de exención de impuestos?",
-      a: `No hace falta. Primos Maternos no cobra impuesto sobre las ventas en ningún pedido, así que el precio de la cotización o del pago en línea es el total. Si su oficina exige tener un certificado archivado, envíelo a ${ORG.email} junto con su orden de compra y lo guardamos con su cuenta.`,
+      a: COLLECT_NJ_TAX
+        ? `Envíelo a ${ORG.email} antes de hacer el pedido y le facturamos sin impuesto. El impuesto sobre las ventas se aplica solo a los pedidos enviados a Nueva Jersey, donde las organizaciones exentas usan el formulario ST-5. El pago en línea no puede aplicar la exención, así que pida una cotización. A los pedidos enviados a otros estados no se les agrega impuesto.`
+        : `No hace falta. Primos Maternos no cobra impuesto sobre las ventas en ningún pedido, así que el precio de la cotización o del pago en línea es el total. Si su oficina exige tener un certificado archivado, envíelo a ${ORG.email} junto con su orden de compra y lo guardamos con su cuenta.`,
     },
     {
       q: "¿Un mismo pedido puede enviarse a varias direcciones?",
