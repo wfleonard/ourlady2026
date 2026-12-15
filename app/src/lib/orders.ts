@@ -382,7 +382,7 @@ export const shippingOf = (session: Stripe.Checkout.Session) =>
 
 // Stripe only returns sessions from the same mode as the key.
 const sessionPrefix = () => (process.env.STRIPE_SECRET_KEY?.includes("_live_") ? "cs_live_%" : "cs_test_%");
-const MISSING_ADDRESS = `stripe_session_id LIKE $1 AND shipping_line1 IS NULL`;
+const MISSING_ADDRESS = `stripe_session_id LIKE $1 AND shipping_line1 IS NULL AND status <> 'canceled'`;
 
 export async function countMissingAddresses(): Promise<number> {
   const { rows } = await pool.query<{ n: number }>(
